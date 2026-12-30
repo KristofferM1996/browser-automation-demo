@@ -10,6 +10,7 @@ from leavers.process import ALREADY_DONE, FAILED, READY, REGISTERED, REVIEW, pro
 from leavers.validate import Leaver, read_list
 
 LIST = DATA.with_name("leavers.csv")
+MISTAKES = DATA.with_name("leavers-with-mistakes.csv")
 
 
 @pytest.fixture(scope="module")
@@ -36,6 +37,14 @@ def run(driver):
 
 def test_example_list(run):
     site, results = run(read_list(LIST))
+    assert [r.line for r in results if r.status == ALREADY_DONE] == [6]
+    assert [r.line for r in results if r.status == REVIEW] == [9]
+    assert sum(r.status == REGISTERED for r in results) == 10
+    assert not any(number in ("1006", "1008") for number, _, _ in site.saves)
+
+
+def test_list_with_mistakes(run):
+    site, results = run(read_list(MISTAKES))
     assert {r.line: r.status for r in results} == {
         2: REGISTERED, 3: REGISTERED, 4: REVIEW, 5: REVIEW, 6: REVIEW, 7: ALREADY_DONE,
         8: REGISTERED, 9: REVIEW, 10: REVIEW, 11: REVIEW, 12: REVIEW, 13: REVIEW,
@@ -48,7 +57,7 @@ def test_example_list(run):
 
 
 def test_dry_run_leaves_the_site_unchanged(run):
-    site, results = run(read_list(LIST), dry_run=True)
+    site, results = run(read_list(MISTAKES), dry_run=True)
     assert sum(r.status == READY for r in results) == 3
     assert site.saves == []
 

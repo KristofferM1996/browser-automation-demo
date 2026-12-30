@@ -9,3 +9,10 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 1008,Filip Testmann,Solsiden Drift AS,2024-04-02,2026-09-30,51500,Ended
 1009,Thea Demodal,Solsiden Drift AS,2025-06-16,,53000,Active
 1010,Lukas Prøve,Solsiden Drift AS,2016-10-03,,54500,Active
+1011,Ella Fiktiv,Fjordbris AS,2019-09-02,,42500,Active
+1012,Noah Mønster,Fjordbris AS,2022-03-14,,46000,Active
+1013,Sofie Testmann,Nordlys Verksted AS,2020-06-08,,49000,Active
+1014,Henrik Prøve,Nordlys Verksted AS,2026-10-01,,,Active
+1015,Amalie Demodal,Solsiden Drift AS,2018-02-12,,52000,Active
+1016,Jakob Eksempel,Solsiden Drift AS,2023-08-21,,43500,Active
+1017,Leah Mønster,Solsiden Drift AS,2021-11-15,,47500,Active

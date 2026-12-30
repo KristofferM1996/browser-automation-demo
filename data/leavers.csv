@@ -1,13 +1,13 @@
 employee_no,name,end_date
 1001,Nora Eksempel,2026-11-30
 1002,Emil Testmann,2026-11-30
-1003,Ingrid Prøve,30.11.2026
-1004,Jonas Demo,2026-11-30
-1005,Sara Fiktiv,2022-08-31
+1011,Ella Fiktiv,2026-11-30
+1012,Noah Mønster,2026-11-13
 1006,Oskar Mønster,2026-10-31
-1007,Maja Eksempel,2026-11-15
+1013,Sofie Testmann,2026-11-30
+1014,Henrik Prøve,2026-11-30
 1008,Filip Testmann,2026-11-30
-1009,Thea Demodal,2026-11-30
-1009,Thea Demodal,2026-12-31
-1010,Lukas Prøve,
-1099,Ukjent Person,2026-11-30
+1015,Amalie Demodal,2026-11-20
+1016,Jakob Eksempel,2026-11-30
+1007,Maja Eksempel,2026-11-15
+1017,Leah Mønster,2026-11-30

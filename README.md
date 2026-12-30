@@ -4,7 +4,7 @@ A Python program that registers people who have left their jobs, in an HR websit
 
 **Everything here is made up:** the website, the companies and the people. It is based on a program I made in my own time, which was then used at work. The logic is the same, but the code is rewritten, and it contains no data, screenshots or internal names from any employer.
 
-![The report after a run: registered, already done and needs review](docs/report.png)
+![The report after a run: ten registered, one already done and one that needs review](docs/report.png)
 
 *The report from the example list, shown as a table.*
 
@@ -49,23 +49,28 @@ The program starts the demo website itself. `--dry-run` checks everything withou
 
 *The made-up HR website, right after the program saved an end date.*
 
-The example list has 12 rows, and most of them contain a mistake on purpose:
+The example list has 12 rows. Ten are registered, one was done before, and one is left for a person because the system already has another end date:
 
 ```
-    8  needs review
-    3  registered
+   10  registered
     1  already done
+    1  needs review
 ```
 
-The report in `output/` gives the reason for each row:
+The report in `output/` gives the reason for each row.
+
+### See what it stops
+
+A second list has mistakes on purpose, to show what the program refuses to save:
+
+```
+python -m leavers data/leavers-with-mistakes.csv
+```
 
 | Employee | Result | Reason |
 |---|---|---|
-| 1001 | registered | Ended, read back and checked |
-| 1002 | registered | Never started, read back and checked |
 | 1003 | needs review | '30.11.2026' is not a date written as YYYY-MM-DD |
 | 1004 | needs review | the name does not match the system |
-| 1006 | already done | |
 | 1009 | needs review | the employee is in the list more than once |
 
 ## Choices worth explaining
@@ -90,7 +95,7 @@ python -m ruff check .
 python -m pytest
 ```
 
-There are 28 tests. Most check the rules without a browser. Five run the whole flow in a real browser against the demo website. GitHub Actions runs them all.
+There are 29 tests. Most check the rules without a browser. Six run the whole flow in a real browser against the demo website. GitHub Actions runs them all.
 
 ## Limits
 
