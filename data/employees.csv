@@ -1,11 +1,11 @@
-employee_no,name,company,start_date,end_date
-1001,Nora Eksempel,Fjordbris AS,2019-03-01,
-1002,Emil Testmann,Fjordbris AS,2021-08-16,
-1003,Ingrid Prøve,Fjordbris AS,2020-01-06,
-1004,Jonas Demodal,Nordlys Verksted AS,2018-05-14,
-1005,Sara Fiktiv,Nordlys Verksted AS,2022-09-01,
-1006,Oskar Mønster,Nordlys Verksted AS,2023-02-01,2026-10-31
-1007,Maja Eksempel,Solsiden Drift AS,2017-11-20,
-1008,Filip Testmann,Solsiden Drift AS,2024-04-02,2026-09-30
-1009,Thea Demodal,Solsiden Drift AS,2025-06-16,
-1010,Lukas Prøve,Solsiden Drift AS,2016-10-03,
+employee_no,name,company,start_date,end_date,monthly_salary,contract_status
+1001,Nora Eksempel,Fjordbris AS,2019-03-01,,41000,Active
+1002,Emil Testmann,Fjordbris AS,2021-08-16,,,Active
+1003,Ingrid Prøve,Fjordbris AS,2020-01-06,,44000,Active
+1004,Jonas Demodal,Nordlys Verksted AS,2018-05-14,,45500,Active
+1005,Sara Fiktiv,Nordlys Verksted AS,2022-09-01,,47000,Active
+1006,Oskar Mønster,Nordlys Verksted AS,2023-02-01,2026-10-31,48500,Ended
+1007,Maja Eksempel,Solsiden Drift AS,2017-11-20,,50000,Active
+1008,Filip Testmann,Solsiden Drift AS,2024-04-02,2026-09-30,51500,Ended
+1009,Thea Demodal,Solsiden Drift AS,2025-06-16,,53000,Active
+1010,Lukas Prøve,Solsiden Drift AS,2016-10-03,,54500,Active

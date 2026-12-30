@@ -18,7 +18,8 @@ from leavers.process import (
 )
 from leavers.validate import Leaver
 
-NORA = Employee("1", "Nora Eksempel", "2020-01-01", "")
+NORA = Employee("1", "Nora Eksempel", "2020-01-01", "Active", has_salary=True)
+NO_SALARY = replace(NORA, has_salary=False)
 ROW = Leaver(2, "1", "Nora Eksempel", "2026-11-30")
 
 
@@ -35,23 +36,44 @@ class FakeSite:
         self.open = self.employees.get(employee_no)
         return self.open
 
-    def register(self, end_date):
-        self.saves.append((self.open.employee_no, end_date))
+    def set_end_date(self, end_date):
+        self.save(end_date=end_date)
+
+    def set_contract_status(self, status):
+        self.save(contract_status=status)
+
+    def save(self, **change):
+        self.saves.append(change)
         if self.stores:
-            self.employees[self.open.employee_no] = replace(self.open, end_date=end_date)
+            self.open = self.employees[self.open.employee_no] = replace(self.open, **change)
 
 
 def test_registers_once_and_reads_back():
     site = FakeSite(NORA)
     assert process_with_retry(site, ROW)[0] == REGISTERED
-    assert site.saves == [("1", "2026-11-30")]
+    assert site.saves == [{"end_date": "2026-11-30"}, {"contract_status": "Ended"}]
+
+
+def test_someone_without_a_salary_never_started_and_gets_no_end_date():
+    site = FakeSite(NO_SALARY)
+    assert process_with_retry(site, ROW) == (REGISTERED, "Never started, read back and checked")
+    assert site.saves == [{"contract_status": "Never started"}]
+
+
+def test_a_half_finished_person_is_completed():
+    site = FakeSite(replace(NORA, end_date="2026-11-30"))
+    assert process_with_retry(site, ROW)[0] == REGISTERED
+    assert site.saves == [{"contract_status": "Ended"}]
 
 
 @pytest.mark.parametrize("employee, status, detail", [
     (replace(NORA, name="Nora Annen"), REVIEW, "name does not match"),
     (replace(NORA, end_date="2026-10-31"), REVIEW, "another end date"),
     (replace(NORA, start_date="2026-12-01"), REVIEW, "before the start date"),
-    (replace(NORA, end_date="2026-11-30"), ALREADY_DONE, ""),
+    (replace(NORA, contract_status="Never started"), REVIEW, "already Never started"),
+    (replace(NO_SALARY, contract_status="Ended"), REVIEW, "already Ended"),
+    (replace(NORA, end_date="2026-11-30", contract_status="Ended"), ALREADY_DONE, ""),
+    (replace(NO_SALARY, contract_status="Never started"), ALREADY_DONE, ""),
 ])
 def test_nothing_is_saved_when_the_system_disagrees_or_is_up_to_date(employee, status, detail):
     site = FakeSite(employee)

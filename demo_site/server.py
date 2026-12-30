@@ -11,10 +11,13 @@ from urllib.parse import parse_qs, urlparse
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "employees.csv"
 
+NO_SALARY = '<p id="no-salary">No salary is registered</p>'
+FIELDS = {"end_date": "End date", "contract_status": "Contract status"}
+
 PAGE = """<!doctype html><html lang="en"><meta charset="utf-8"><title>{title}</title>
 <style>body{{font:16px system-ui;max-width:640px;margin:40px auto;padding:0 16px}}
 dt{{font-weight:600;margin-top:8px}}dd{{margin:0}}label{{display:block;margin:12px 0}}
-.error{{color:#a00}}.saved{{color:#060}}</style><h1>Demo HR</h1>{body}</html>"""
+.saved{{color:#060}}iframe{{width:100%;height:640px;border:1px solid #ccc}}</style><h1>Demo HR</h1>{body}</html>"""
 
 SEARCH = """<label>Employee number <input id="employee-no"></label><button id="search">Search</button>
 <div id="result"></div><script>
@@ -24,10 +27,21 @@ document.getElementById('search').onclick = async () => {
   document.getElementById('result').innerHTML = await reply.text();
 };</script>"""
 
-EMPLOYEE = """<p><a href="/">Back to search</a></p>{message}
+# The details are in a frame, as they often are in older systems.
+EMPLOYEE = """<p><a href="/">Back to search</a></p>
+<iframe title="Employee form" src="/form/{employee_no}"></iframe>"""
+
+FORM = """{message}
 <dl><dt>Employee number</dt><dd id="number">{employee_no}</dd><dt>Name</dt><dd id="name">{name}</dd>
 <dt>Company</dt><dd id="company">{company}</dd><dt>Start date</dt><dd id="start-date">{start_date}</dd>
-<dt>End date</dt><dd id="end-date">{end_date}</dd></dl>
+<dt>Contract status</dt><dd id="contract-status">{contract_status}</dd></dl>
+<h2>Salary</h2>{salary}
+<h2>Contract</h2><form method="post"><label>New status <select name="contract_status" id="new-status">
+<option>Active</option><option>Ended</option><option>Never started</option></select></label>
+<button id="save-status">Save status</button></form>"""
+
+SALARY = """<p id="salary">Monthly salary: {monthly_salary}</p>
+<dl><dt>End date</dt><dd id="end-date">{end_date}</dd></dl>
 <form method="post"><label>New end date (YYYY-MM-DD) <input name="end_date" id="new-end-date"></label>
 <button type="button" id="save">Save</button>
 <p id="confirm" hidden>Register this end date? <button id="confirm-save">Yes, register</button></p></form>
@@ -69,32 +83,36 @@ class Handler(BaseHTTPRequestHandler):
                 self.reply(200, f'<p><a id="open" href="/employee/{number}">Open employee {number}</a></p>')
             else:
                 self.reply(200, '<p id="not-found">No employee found</p>')
-        elif self.employee():
-            self.show_employee()
+        elif self.employee("/employee"):
+            self.reply(200, PAGE.format(title="Employee", body=EMPLOYEE.format(**self.employee("/employee"))))
+        elif self.employee("/form"):
+            self.show_form()
         else:
             self.reply(404, "Not found")
 
     def do_POST(self):
         length = int(self.headers.get("Content-Length", 0))
         form = parse_qs(self.rfile.read(length).decode("utf-8"))
-        employee = self.employee()
-        if not employee:
+        employee = self.employee("/form")
+        field = next((name for name in FIELDS if name in form), None)
+        if not employee or not field:
             return self.reply(404, "Not found")
         number = employee["employee_no"]
-        employee["end_date"] = form.get("end_date", [""])[0].strip()
-        self.server.saves.append((number, employee["end_date"]))
+        employee[field] = form[field][0].strip()
+        self.server.saves.append((number, field, employee[field]))
         if number in self.server.lose_reply_for:
             self.server.lose_reply_for.discard(number)
             return self.reply(500, "Internal error")
-        self.show_employee('<p class="saved" id="saved">End date registered</p>')
+        self.show_form(f'<p class="saved" id="saved-{field}">{FIELDS[field]} saved</p>')
 
-    def employee(self):
+    def employee(self, page):
         prefix, _, number = urlparse(self.path).path.rpartition("/")
-        return self.server.employees.get(number) if prefix == "/employee" else None
+        return self.server.employees.get(number) if prefix == page else None
 
-    def show_employee(self, message=""):
-        values = {key: escape(value) for key, value in self.employee().items()}
-        self.reply(200, PAGE.format(title="Employee", body=EMPLOYEE.format(message=message, **values)))
+    def show_form(self, message=""):
+        values = {key: escape(value) for key, value in self.employee("/form").items()}
+        salary = (SALARY if values["monthly_salary"] else NO_SALARY).format(**values)
+        self.reply(200, PAGE.format(title="Employee form", body=FORM.format(message=message, salary=salary, **values)))
 
     def reply(self, status, text):
         content = text.encode("utf-8")

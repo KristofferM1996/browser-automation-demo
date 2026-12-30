@@ -6,7 +6,7 @@ import pytest
 
 from demo_site.server import DATA, DemoSite
 from leavers.hr_site import HrSite, open_browser
-from leavers.process import ALREADY_DONE, READY, REGISTERED, REVIEW, process_all
+from leavers.process import ALREADY_DONE, FAILED, READY, REGISTERED, REVIEW, process_all
 from leavers.validate import Leaver, read_list
 
 LIST = DATA.with_name("leavers.csv")
@@ -40,7 +40,11 @@ def test_example_list(run):
         2: REGISTERED, 3: REGISTERED, 4: REVIEW, 5: REVIEW, 6: REVIEW, 7: ALREADY_DONE,
         8: REGISTERED, 9: REVIEW, 10: REVIEW, 11: REVIEW, 12: REVIEW, 13: REVIEW,
     }
-    assert site.saves == [("1001", "2026-11-30"), ("1002", "2026-11-30"), ("1007", "2026-11-15")]
+    assert site.saves == [
+        ("1001", "end_date", "2026-11-30"), ("1001", "contract_status", "Ended"),
+        ("1002", "contract_status", "Never started"),
+        ("1007", "end_date", "2026-11-15"), ("1007", "contract_status", "Ended"),
+    ]
 
 
 def test_dry_run_leaves_the_site_unchanged(run):
@@ -53,5 +57,18 @@ def test_a_save_with_a_lost_reply_is_not_saved_twice(run):
     row = Leaver(2, "1001", "Nora Eksempel", "2026-11-30")
     site, results = run([row], lose_reply_for=["1001"])
     assert results[0].status == REGISTERED
+    assert site.saves == [("1001", "end_date", "2026-11-30"), ("1001", "contract_status", "Ended")]
+
+
+def test_a_finished_person_is_recognised_after_a_lost_reply(run):
+    row = Leaver(2, "1002", "Emil Testmann", "2026-11-30")
+    site, results = run([row], lose_reply_for=["1002"])
     assert results[0].detail == "found in the system after an error"
-    assert site.saves == [("1001", "2026-11-30")]
+    assert site.saves == [("1002", "contract_status", "Never started")]
+
+
+def test_a_page_that_does_not_answer_is_never_read_as_no_salary(run, monkeypatch):
+    monkeypatch.setattr("demo_site.server.NO_SALARY", "")
+    site, results = run([Leaver(2, "1002", "Emil Testmann", "2026-11-30")])
+    assert results[0].status == FAILED
+    assert site.saves == []

@@ -22,7 +22,7 @@ def write_report(results, folder):
 
 
 def main():
-    parser = argparse.ArgumentParser(prog="leavers", description="Register end dates from a list in the demo HR site")
+    parser = argparse.ArgumentParser(prog="leavers", description="Register leavers from a list in the demo HR site")
     parser.add_argument("list", type=Path, help="CSV file with employee_no, name and end_date")
     parser.add_argument("--url", help="address of a running demo site (default: start one)")
     parser.add_argument("--dry-run", action="store_true", help="check everything, but save nothing")
