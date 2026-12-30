@@ -4,6 +4,10 @@ A Python program that registers people who have left their jobs, in an HR websit
 
 **Everything here is made up:** the website, the companies and the people. It is based on a program I made in my own time, which was then used at work. The logic is the same, but the code is rewritten, and it contains no data, screenshots or internal names from any employer.
 
+![The report after a run: registered, already done and needs review](docs/report.png)
+
+*The report from the example list, shown as a table.*
+
 ## The problem
 
 Someone gets a list of leavers and updates each person in a website by hand. It is slow, and mistakes are easy to make. Automating the clicks is the simple part. The program must also know when *not* to save.
@@ -40,6 +44,10 @@ python -m leavers data/leavers.csv
 ```
 
 The program starts the demo website itself. `--dry-run` checks everything without saving. Add `--show` to watch the browser, or `--browser edge` to use Edge.
+
+<img src="docs/demo-site.png" width="420" alt="The made-up HR website after an end date was saved">
+
+*The made-up HR website, right after the program saved an end date.*
 
 The example list has 12 rows, and most of them contain a mistake on purpose:
 
