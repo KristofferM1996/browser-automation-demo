@@ -2,7 +2,7 @@
 
 A Python program that registers people who have left their jobs, in an HR website without an API. It sets the end date and the contract status. It uses Selenium, checks every row before saving, and reads the result back afterwards.
 
-**Everything here is made up:** the website, the companies and the people. It is based on a program I made that was used at work. The logic is the same, but the code is rewritten, and it contains no data, screenshots or internal names from any employer.
+**Everything here is made up:** the website, the companies and the people. It is based on a program I made in my own time, which was then used at work. The logic is the same, but the code is rewritten, and it contains no data, screenshots or internal names from any employer.
 
 ## The problem
 
