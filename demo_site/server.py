@@ -15,11 +15,15 @@ NO_SALARY = '<p id="no-salary">No salary is registered</p>'
 FIELDS = {"end_date": "End date", "contract_status": "Contract status"}
 
 PAGE = """<!doctype html><html lang="en"><meta charset="utf-8"><title>{title}</title>
-<style>body{{font:16px system-ui;max-width:640px;margin:40px auto;padding:0 16px}}
-dt{{font-weight:600;margin-top:8px}}dd{{margin:0}}label{{display:block;margin:12px 0}}
-.saved{{color:#060}}iframe{{width:100%;height:640px;border:1px solid #ccc}}</style><h1>Demo HR</h1>{body}</html>"""
+<style>body{{font:16px system-ui;color:#1f2933;max-width:640px;margin:32px auto;padding:0 16px}}
+h1{{color:#1b4965}}h2{{font-size:18px;border-top:1px solid #d9dee4;padding-top:16px}}
+dl{{display:grid;grid-template-columns:160px 1fr;gap:8px}}dt{{font-weight:600}}dd{{margin:0}}label{{display:block;margin:12px 0}}
+input,select,button{{font:inherit;padding:6px 10px;border:1px solid #9aa5b1;border-radius:4px}}
+button{{background:#1b4965;color:#fff}}
+.saved{{background:#e3f4e8;color:#176b34;padding:8px 12px;border-radius:4px}}
+iframe{{width:100%;height:640px;border:1px solid #d9dee4;border-radius:6px}}</style>{body}</html>"""
 
-SEARCH = """<label>Employee number <input id="employee-no"></label><button id="search">Search</button>
+SEARCH = """<h1>Demo HR</h1><label>Employee number <input id="employee-no"></label><button id="search">Search</button>
 <div id="result"></div><script>
 document.getElementById('search').onclick = async () => {
   const no = document.getElementById('employee-no').value;
@@ -28,7 +32,7 @@ document.getElementById('search').onclick = async () => {
 };</script>"""
 
 # The details are in a frame, as they often are in older systems.
-EMPLOYEE = """<p><a href="/">Back to search</a></p>
+EMPLOYEE = """<h1>Demo HR</h1><p><a href="/">Back to search</a></p>
 <iframe title="Employee form" src="/form/{employee_no}"></iframe>"""
 
 FORM = """{message}
