@@ -1,6 +1,6 @@
-# Browser Automation Demo
+# Offboarding Bot
 
-[![Tests](https://github.com/KristofferM1996/browser-automation-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/KristofferM1996/browser-automation-demo/actions/workflows/tests.yml)
+[![Tests](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml)
 
 A Python program that registers people who have left their jobs, in an HR website without an API. It sets the end date and the contract status. It uses Selenium, checks every row before saving, and reads the result back afterwards.
 
@@ -42,16 +42,14 @@ Anything unclear is left for a person to look at. The program never guesses.
 You need Python 3.12 or newer and Chrome or Edge.
 
 ```
-git clone https://github.com/KristofferM1996/browser-automation-demo.git
-cd browser-automation-demo
+git clone https://github.com/KristofferM1996/offboarding-bot.git
+cd offboarding-bot
 python -m pip install -r requirements.txt
 python -m leavers data/leavers.csv --dry-run
 python -m leavers data/leavers.csv
 ```
 
 The program starts the demo website itself. `--dry-run` checks everything without saving. Add `--show` to watch the browser, or `--browser edge` to use Edge.
-
-*The made-up HR website, right after the program saved an end date.*
 
 The example list has 12 rows. Ten are registered, one was done before, and one is left for a person because the system already has another end date:
 
