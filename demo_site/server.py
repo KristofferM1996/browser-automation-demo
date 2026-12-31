@@ -17,7 +17,8 @@ FIELDS = {"end_date": "End date", "contract_status": "Contract status"}
 PAGE = """<!doctype html><html lang="en"><meta charset="utf-8"><title>{title}</title>
 <style>body{{font:16px system-ui;color:#1f2933;max-width:640px;margin:32px auto;padding:0 16px}}
 h1{{color:#1b4965}}h2{{font-size:18px;border-top:1px solid #d9dee4;padding-top:16px}}
-dl{{display:grid;grid-template-columns:160px 1fr;gap:8px}}dt{{font-weight:600}}dd{{margin:0}}label{{display:block;margin:12px 0}}
+dl{{display:grid;grid-template-columns:160px 1fr;gap:8px}}dt{{font-weight:600}}dd{{margin:0}}
+label{{display:block;margin:12px 0}}
 input,select,button{{font:inherit;padding:6px 10px;border:1px solid #9aa5b1;border-radius:4px}}
 button{{background:#1b4965;color:#fff}}
 .saved{{background:#e3f4e8;color:#176b34;padding:8px 12px;border-radius:4px}}
