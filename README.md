@@ -6,6 +6,10 @@ A Python program that registers people who have left their jobs, in an HR websit
 
 **Everything here is made up:** the website, the companies and the people. It is based on a program I made in my own time, which was then used at work. The logic is the same, but the code is rewritten, and it contains no data, screenshots or internal names from any employer.
 
+<img src="docs/demo.gif" width="560" alt="The program finds two employees, saves the changes and opens each person again to check">
+
+*A real run in the made-up HR website, slowed down.*
+
 ![The report after a run: ten registered, one already done and one that needs review](docs/report.png)
 
 *The report from the example list, shown as a table.*
@@ -46,8 +50,6 @@ python -m leavers data/leavers.csv
 ```
 
 The program starts the demo website itself. `--dry-run` checks everything without saving. Add `--show` to watch the browser, or `--browser edge` to use Edge.
-
-<img src="docs/demo-site.png" width="420" alt="The made-up HR website after an end date was saved">
 
 *The made-up HR website, right after the program saved an end date.*
 
