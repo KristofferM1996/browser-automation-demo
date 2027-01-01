@@ -140,4 +140,4 @@ There are 40 tests. Most check the rules without a browser. Nine run the whole f
 - The times are from my own PC and a made-up website that waits 0.2 seconds before each search result. A slower website makes the bot slower. `scripts/time_big_list.py` repeats the measurement.
 - If a website has an API, use that instead. Browser automation breaks more easily.
 
-The code was written with AI coding agents.
+The code was written with AI coding agents. [MIT licence](LICENSE).
