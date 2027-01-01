@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offboarding Bot: try to fool it</title>
+<meta name="description" content="A bot registers people who have left their jobs. Change the list, and see what it refuses to save.">
+<meta property="og:title" content="Offboarding Bot: try to fool it">
+<meta property="og:description" content="A bot registers people who have left their jobs. Change the list, and see what it refuses to save.">
+<meta property="og:image" content="https://kristofferm1996.github.io/offboarding-bot/preview.png">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Try to fool the bot.</h1>
+    <p>It gets a list of people who have left their jobs, and registers each of them in an HR website. Put mistakes in the list, and see what it refuses to save.</p>
+  </div>
+  <a href="https://github.com/KristofferM1996/offboarding-bot">See the code on GitHub</a>
+</header>
+<main>
+  <section id="controls">
+    <h2>Make a mistake</h2>
+    <div id="tricks"></div>
+    <p id="hint">You can also type in the list yourself.</p>
+    <fieldset>
+      <legend>The HR website</legend>
+      <label><input type="radio" name="trouble" value="" checked><span>Works</span></label>
+      <label><input type="radio" name="trouble" value="lost"><span>Loses an answer</span></label>
+      <label><input type="radio" name="trouble" value="down"><span>Goes down</span></label>
+    </fieldset>
+    <button id="run" disabled>Starting Python…</button>
+  </section>
+  <section id="browser" aria-label="The HR website">
+    <div id="bar"><i></i><i></i><i></i><span>Demo HR, a made-up website</span></div>
+    <div id="hr"></div>
+    <p id="now">The bot has not started.</p>
+  </section>
+  <section id="verdict" hidden>
+    <h2 id="headline" aria-live="polite"></h2>
+    <p id="why"></p>
+  </section>
+  <section id="list">
+    <div class="top"><h2>The list</h2><button id="reset" hidden>Undo all changes</button></div>
+    <div id="rows"></div>
+  </section>
+</main>
+<footer>
+  <p><strong>The bot's rules are the real Python code, running in your browser.</strong> The program itself uses Selenium to control Chrome, which a web page cannot do. Here you see each step it asked for, slowed down or sped up. A test compares the answers with a run in a real browser.</p>
+  <p>The website, the companies and the people are made up. <a href="https://github.com/KristofferM1996/offboarding-bot#readme">See a real run, and how it works</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

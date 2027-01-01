@@ -2,6 +2,10 @@
 
 [![Tests](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml)
 
+## [Try to fool the bot in your browser](https://kristofferm1996.github.io/offboarding-bot/)
+
+Put mistakes in the list, and see what it refuses to save. The rules are the real Python code, running in the browser.
+
 A Python program that registers people who have left their jobs, in an HR website without an API. It sets the end date and the contract status. It uses Selenium, checks every row before saving, and reads the result back afterwards.
 
 **Everything here is made up:** the website, the companies and the people. It is based on a program I made in my own time, which was then used at work. The logic is the same, but the code is rewritten, and it contains no data, screenshots or internal names from any employer.
@@ -97,7 +101,7 @@ python -m ruff check .
 python -m pytest
 ```
 
-There are 29 tests. Most check the rules without a browser. Six run the whole flow in a real browser against the demo website. GitHub Actions runs them all.
+There are 35 tests. Most check the rules without a browser. Eight run the whole flow in a real browser against the demo website, and two of them check that the web page gives the same answers. GitHub Actions runs them all.
 
 ## Limits
 
@@ -113,6 +117,7 @@ There are 29 tests. Most check the rules without a browser. Six run the whole fl
 | `leavers/process.py` | Rules for what to save, skip or stop |
 | `leavers/hr_site.py` | Selenium code for the website |
 | `demo_site/server.py` | The made-up HR website |
+| `demo_site/playground.py`, `site/` | The web page where you can change the list. Build it with `python scripts/build_demo.py --serve` |
 | `data/` | Made-up employees and leavers |
 
 The code was written with AI coding agents.

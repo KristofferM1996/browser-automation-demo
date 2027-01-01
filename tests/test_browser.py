@@ -1,9 +1,12 @@
 """The whole flow in a real browser against the demo site."""
 
+import json
 import os
+from dataclasses import asdict
 
 import pytest
 
+from demo_site import playground
 from demo_site.server import DATA, DemoSite
 from leavers.hr_site import HrSite, open_browser
 from leavers.process import ALREADY_DONE, FAILED, READY, REGISTERED, REVIEW, process_all
@@ -54,6 +57,14 @@ def test_list_with_mistakes(run):
         ("1002", "contract_status", "Never started"),
         ("1007", "end_date", "2026-11-15"), ("1007", "contract_status", "Ended"),
     ]
+
+
+@pytest.mark.parametrize("path", [LIST, MISTAKES], ids=["example", "mistakes"])
+def test_the_web_page_gives_the_same_answers_as_a_browser(run, path, tmp_path):
+    rows = [{"employee_no": r.employee_no, "name": r.name, "end_date": r.end_date} for r in read_list(path)]
+    _, results = run(read_list(path))
+    shown = json.loads(playground.run(json.dumps(rows), folder=tmp_path))
+    assert shown["results"] == [asdict(result) for result in results]
 
 
 def test_dry_run_leaves_the_site_unchanged(run):
