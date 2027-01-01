@@ -1,0 +1,1001 @@
+employee_no,name,company,start_date,end_date,monthly_salary,contract_status
+2001,Henrik Modell,Lyngheia Kantine AS,2024-07-14,2026-11-30,47000,Ended
+2002,Oskar Skisse,Nordlys Verksted AS,2020-11-29,,57000,Active
+2003,Jakob Demodal,Solsiden Drift AS,2023-08-24,,43000,Active
+2004,Oskar Eksempel,Lyngheia Kantine AS,2023-08-14,,40500,Active
+2005,Henrik Påfunn,Fjordbris AS,2025-12-19,,60000,Active
+2006,Amalie Påfunn,Nordlys Verksted AS,2025-02-08,,53000,Active
+2007,Jonas Fiktiv,Fjordbris AS,2017-10-21,,36000,Active
+2008,Nora Modell,Solsiden Drift AS,2025-08-02,,52500,Active
+2009,Aksel Testmann,Lyngheia Kantine AS,2018-03-09,,46000,Active
+2010,Filip Demodal,Lyngheia Kantine AS,2020-01-06,,39500,Active
+2011,Amalie Mønster,Solsiden Drift AS,2021-06-12,,51000,Active
+2012,Nora Eksempel,Fjordbris AS,2017-08-11,,43000,Active
+2013,Nora Mønster,Nordlys Verksted AS,2017-06-04,,56000,Active
+2014,Ella Mønster,Lyngheia Kantine AS,2019-10-15,,57500,Active
+2015,Sofie Testmann,Nordlys Verksted AS,2025-09-26,,45500,Active
+2016,Henrik Mønster,Tindebrus AS,2016-01-29,,58500,Active
+2017,Jakob Øvelse,Lyngheia Kantine AS,2022-12-05,,48500,Active
+2018,Nora Fiktiv,Fjordbris AS,2026-01-20,,42000,Active
+2019,Ella Demodal,Fjordbris AS,2025-11-26,,38000,Active
+2020,Thea Demodal,Fjordbris AS,2022-04-03,,59000,Active
+2021,Emil Prøve,Solsiden Drift AS,2017-09-29,,54500,Active
+2022,Ingrid Utkast,Nordlys Verksted AS,2019-02-21,,42500,Active
+2023,Nora Kladd,Nordlys Verksted AS,2016-03-25,,60000,Active
+2024,Leah Skisse,Lyngheia Kantine AS,2020-12-04,,41000,Active
+2025,Leah Øvelse,Fjordbris AS,2023-11-26,,56500,Active
+2026,Emil Utkast,Fjordbris AS,2024-05-23,,57500,Active
+2027,Jakob Fiktiv,Nordlys Verksted AS,2024-01-22,,36500,Active
+2028,Lukas Demodal,Nordlys Verksted AS,2019-09-16,,46500,Active
+2029,Filip Kladd,Tindebrus AS,2024-10-25,,,Active
+2030,Jakob Utkast,Tindebrus AS,2017-09-11,,40500,Active
+2031,Sofie Øvelse,Tindebrus AS,2018-03-17,,43500,Active
+2032,Thea Mønster,Lyngheia Kantine AS,2020-07-08,,49500,Active
+2033,Oskar Prøve,Lyngheia Kantine AS,2019-04-06,,45000,Active
+2034,Thea Prøve,Lyngheia Kantine AS,2021-01-20,,41000,Active
+2035,Thea Fiktiv,Solsiden Drift AS,2021-12-20,,59500,Active
+2036,Leah Testmann,Nordlys Verksted AS,2024-06-22,,59500,Active
+2037,Amalie Påfunn,Tindebrus AS,2021-09-13,,58000,Active
+2038,Maja Prøve,Lyngheia Kantine AS,2024-09-08,,36000,Active
+2039,Ingrid Testmann,Tindebrus AS,2020-07-24,,53000,Active
+2040,Noah Øvelse,Tindebrus AS,2024-09-29,,49000,Active
+2041,Nora Påfunn,Solsiden Drift AS,2023-01-14,,50000,Active
+2042,Filip Testmann,Fjordbris AS,2023-12-31,,37500,Active
+2043,Sara Eksempel,Nordlys Verksted AS,2016-05-13,,50500,Active
+2044,Leah Demodal,Solsiden Drift AS,2021-08-03,2026-11-30,43500,Ended
+2045,Jakob Modell,Solsiden Drift AS,2020-11-25,,43500,Active
+2046,Emil Demodal,Lyngheia Kantine AS,2018-04-11,,49000,Active
+2047,Ella Modell,Nordlys Verksted AS,2019-01-31,,47000,Active
+2048,Sara Øvelse,Fjordbris AS,2025-12-21,,51500,Active
+2049,Sara Mønster,Lyngheia Kantine AS,2023-02-08,,50500,Active
+2050,Oskar Modell,Fjordbris AS,2018-11-15,,50000,Active
+2051,Nora Mønster,Nordlys Verksted AS,2021-06-24,,57000,Active
+2052,Filip Prøve,Nordlys Verksted AS,2021-10-18,,39500,Active
+2053,Noah Mønster,Fjordbris AS,2023-03-05,,54000,Active
+2054,Ella Demodal,Tindebrus AS,2016-06-27,,49500,Active
+2055,Amalie Utkast,Tindebrus AS,2024-09-17,,47000,Active
+2056,Emil Øvelse,Tindebrus AS,2017-07-09,,40000,Active
+2057,Sara Eksempel,Lyngheia Kantine AS,2022-06-14,,47000,Active
+2058,Filip Modell,Solsiden Drift AS,2026-02-09,,41000,Active
+2059,Emil Mønster,Nordlys Verksted AS,2018-01-18,,45000,Active
+2060,Thea Påfunn,Nordlys Verksted AS,2024-08-08,,49500,Active
+2061,Filip Kladd,Solsiden Drift AS,2019-02-27,,44500,Active
+2062,Maja Kladd,Solsiden Drift AS,2020-03-24,,61500,Active
+2063,Noah Prøve,Tindebrus AS,2024-04-11,,46000,Active
+2064,Leah Demodal,Tindebrus AS,2024-07-17,,56500,Active
+2065,Lukas Kladd,Tindebrus AS,2017-12-20,,55000,Active
+2066,Henrik Fiktiv,Tindebrus AS,2025-06-07,,39000,Active
+2067,Jonas Modell,Nordlys Verksted AS,2019-10-16,,54000,Active
+2068,Filip Utkast,Tindebrus AS,2017-12-24,,54000,Active
+2069,Lukas Skisse,Nordlys Verksted AS,2024-12-22,,55500,Active
+2070,Lukas Demodal,Fjordbris AS,2017-01-29,,61000,Active
+2071,Maja Prøve,Fjordbris AS,2023-08-23,,58000,Active
+2072,Lukas Eksempel,Lyngheia Kantine AS,2016-06-11,,53000,Active
+2073,Sara Demodal,Lyngheia Kantine AS,2016-07-09,2026-10-16,41000,Ended
+2074,Jonas Utkast,Tindebrus AS,2018-07-07,,47000,Active
+2075,Filip Mønster,Solsiden Drift AS,2022-03-10,,,Active
+2076,Leah Eksempel,Lyngheia Kantine AS,2020-05-21,,45000,Active
+2077,Oskar Utkast,Nordlys Verksted AS,2018-03-27,,37500,Active
+2078,Maja Modell,Lyngheia Kantine AS,2017-01-21,,,Active
+2079,Henrik Øvelse,Lyngheia Kantine AS,2018-02-27,,58000,Active
+2080,Oskar Prøve,Fjordbris AS,2022-05-25,,43000,Active
+2081,Leah Fiktiv,Solsiden Drift AS,2023-08-30,,40000,Active
+2082,Thea Påfunn,Lyngheia Kantine AS,2016-10-17,,36000,Active
+2083,Ella Utkast,Solsiden Drift AS,2023-06-28,,49500,Active
+2084,Jakob Eksempel,Fjordbris AS,2017-01-22,,53500,Active
+2085,Jonas Testmann,Nordlys Verksted AS,2019-06-28,,38500,Active
+2086,Jonas Eksempel,Nordlys Verksted AS,2022-12-17,,41500,Active
+2087,Henrik Fiktiv,Fjordbris AS,2022-03-15,,,Active
+2088,Ella Utkast,Tindebrus AS,2019-11-12,,44500,Active
+2089,Emil Øvelse,Solsiden Drift AS,2017-08-24,,60000,Active
+2090,Sofie Prøve,Fjordbris AS,2021-12-03,,43000,Active
+2091,Henrik Mønster,Fjordbris AS,2019-04-28,,58000,Active
+2092,Sofie Skisse,Fjordbris AS,2025-06-14,,61000,Active
+2093,Henrik Utkast,Lyngheia Kantine AS,2023-08-29,,47500,Active
+2094,Maja Mønster,Fjordbris AS,2017-05-01,,43000,Active
+2095,Sara Modell,Tindebrus AS,2021-01-31,,54000,Active
+2096,Amalie Kladd,Fjordbris AS,2024-09-30,,39000,Active
+2097,Filip Prøve,Nordlys Verksted AS,2021-09-20,,55500,Active
+2098,Emil Eksempel,Tindebrus AS,2021-12-11,,52500,Active
+2099,Filip Kladd,Lyngheia Kantine AS,2018-11-20,,51000,Active
+2100,Lukas Utkast,Solsiden Drift AS,2016-06-18,,60000,Active
+2101,Filip Mønster,Fjordbris AS,2017-12-28,,44000,Active
+2102,Ella Kladd,Tindebrus AS,2019-01-29,,52000,Active
+2103,Ingrid Eksempel,Tindebrus AS,2023-01-10,,59000,Active
+2104,Ella Fiktiv,Lyngheia Kantine AS,2017-12-31,,49500,Active
+2105,Nora Modell,Lyngheia Kantine AS,2018-11-12,,37000,Active
+2106,Nora Prøve,Nordlys Verksted AS,2016-03-26,,59000,Active
+2107,Oskar Påfunn,Tindebrus AS,2019-02-23,,37000,Active
+2108,Jakob Fiktiv,Nordlys Verksted AS,2018-03-28,,39500,Active
+2109,Ella Prøve,Solsiden Drift AS,2024-04-02,,60000,Active
+2110,Leah Påfunn,Lyngheia Kantine AS,2017-02-10,,44500,Active
+2111,Henrik Skisse,Solsiden Drift AS,2019-06-16,,53000,Active
+2112,Noah Fiktiv,Solsiden Drift AS,2019-10-21,,43000,Active
+2113,Aksel Demodal,Lyngheia Kantine AS,2023-10-03,,47500,Active
+2114,Emil Modell,Nordlys Verksted AS,2020-10-15,,46000,Active
+2115,Amalie Utkast,Nordlys Verksted AS,2022-01-16,,57000,Active
+2116,Leah Demodal,Fjordbris AS,2018-04-05,,37000,Active
+2117,Sofie Utkast,Tindebrus AS,2023-10-19,,53000,Active
+2118,Henrik Kladd,Fjordbris AS,2024-10-28,2026-11-30,55500,Ended
+2119,Maja Demodal,Tindebrus AS,2016-03-20,,52500,Active
+2120,Oskar Eksempel,Lyngheia Kantine AS,2023-04-08,,48500,Active
+2121,Amalie Skisse,Lyngheia Kantine AS,2017-05-10,,43500,Active
+2122,Filip Utkast,Solsiden Drift AS,2026-02-03,,45000,Active
+2123,Nora Utkast,Nordlys Verksted AS,2016-12-21,,56500,Active
+2124,Ingrid Testmann,Tindebrus AS,2026-01-05,2026-11-13,59000,Ended
+2125,Ella Testmann,Solsiden Drift AS,2023-12-04,,55000,Active
+2126,Filip Skisse,Fjordbris AS,2024-04-12,,,Active
+2127,Filip Utkast,Tindebrus AS,2025-09-11,,45000,Active
+2128,Lukas Kladd,Fjordbris AS,2020-12-15,,54500,Active
+2129,Filip Demodal,Nordlys Verksted AS,2018-06-22,,39500,Active
+2130,Noah Skisse,Fjordbris AS,2025-12-11,,58500,Active
+2131,Jakob Kladd,Fjordbris AS,2016-11-10,,44000,Active
+2132,Amalie Prøve,Fjordbris AS,2022-08-24,,43000,Active
+2133,Jakob Demodal,Solsiden Drift AS,2022-05-13,,,Active
+2134,Jakob Påfunn,Tindebrus AS,2016-04-21,,56500,Active
+2135,Jakob Prøve,Solsiden Drift AS,2023-09-13,,52000,Active
+2136,Henrik Påfunn,Fjordbris AS,2016-06-21,,61500,Active
+2137,Filip Skisse,Lyngheia Kantine AS,2021-03-29,,39500,Active
+2138,Jonas Påfunn,Lyngheia Kantine AS,2020-03-07,,,Active
+2139,Oskar Prøve,Nordlys Verksted AS,2018-03-04,,37000,Active
+2140,Sofie Testmann,Lyngheia Kantine AS,2023-07-28,,38000,Active
+2141,Thea Modell,Fjordbris AS,2025-06-20,,60000,Active
+2142,Lukas Øvelse,Nordlys Verksted AS,2025-10-04,,37000,Active
+2143,Noah Kladd,Solsiden Drift AS,2023-10-04,,47000,Active
+2144,Maja Mønster,Fjordbris AS,2016-10-05,,61000,Active
+2145,Leah Prøve,Fjordbris AS,2025-10-12,,,Active
+2146,Noah Prøve,Tindebrus AS,2023-08-06,2026-11-30,48000,Ended
+2147,Noah Påfunn,Nordlys Verksted AS,2019-10-01,,47500,Active
+2148,Noah Modell,Tindebrus AS,2017-10-13,,44000,Active
+2149,Aksel Fiktiv,Solsiden Drift AS,2020-04-15,,37500,Active
+2150,Ingrid Øvelse,Nordlys Verksted AS,2019-03-08,,50000,Active
+2151,Sofie Øvelse,Tindebrus AS,2022-06-12,,46000,Active
+2152,Oskar Demodal,Nordlys Verksted AS,2024-06-28,,54500,Active
+2153,Ingrid Modell,Tindebrus AS,2017-12-02,,,Active
+2154,Amalie Demodal,Lyngheia Kantine AS,2016-08-04,,46000,Active
+2155,Ingrid Demodal,Tindebrus AS,2023-05-09,,39000,Active
+2156,Sofie Fiktiv,Lyngheia Kantine AS,2025-08-03,,54000,Active
+2157,Noah Utkast,Fjordbris AS,2023-03-26,,,Active
+2158,Lukas Eksempel,Solsiden Drift AS,2024-09-23,,59000,Active
+2159,Ella Mønster,Lyngheia Kantine AS,2020-05-26,,53500,Active
+2160,Emil Modell,Tindebrus AS,2018-12-05,,54500,Active
+2161,Maja Fiktiv,Nordlys Verksted AS,2016-07-26,,54500,Active
+2162,Ingrid Øvelse,Fjordbris AS,2018-03-24,2026-11-20,44000,Ended
+2163,Henrik Testmann,Solsiden Drift AS,2025-01-22,,,Active
+2164,Sara Demodal,Lyngheia Kantine AS,2023-06-20,,40000,Active
+2165,Jonas Demodal,Fjordbris AS,2020-02-12,,37500,Active
+2166,Lukas Utkast,Fjordbris AS,2023-08-16,,59500,Active
+2167,Jonas Kladd,Fjordbris AS,2017-03-11,,55500,Active
+2168,Emil Påfunn,Nordlys Verksted AS,2018-09-25,,60000,Active
+2169,Henrik Fiktiv,Lyngheia Kantine AS,2019-07-23,,52500,Active
+2170,Jonas Øvelse,Nordlys Verksted AS,2018-06-13,,56500,Active
+2171,Amalie Mønster,Nordlys Verksted AS,2019-09-11,,54500,Active
+2172,Noah Modell,Lyngheia Kantine AS,2025-07-15,,46000,Active
+2173,Maja Skisse,Lyngheia Kantine AS,2021-09-30,,44500,Active
+2174,Emil Kladd,Nordlys Verksted AS,2024-10-18,,38500,Active
+2175,Oskar Øvelse,Solsiden Drift AS,2019-09-06,,58500,Active
+2176,Aksel Skisse,Tindebrus AS,2020-08-31,,49000,Active
+2177,Sofie Kladd,Lyngheia Kantine AS,2018-01-22,,38500,Active
+2178,Jonas Fiktiv,Fjordbris AS,2018-07-31,,45000,Active
+2179,Leah Kladd,Solsiden Drift AS,2024-08-29,,52000,Active
+2180,Emil Påfunn,Tindebrus AS,2020-07-30,,60500,Active
+2181,Thea Kladd,Lyngheia Kantine AS,2022-02-06,,54500,Active
+2182,Maja Testmann,Fjordbris AS,2022-01-09,,43500,Active
+2183,Noah Øvelse,Fjordbris AS,2026-03-08,,56500,Active
+2184,Henrik Fiktiv,Fjordbris AS,2019-06-22,,53000,Active
+2185,Henrik Påfunn,Solsiden Drift AS,2017-06-24,,61000,Active
+2186,Ella Demodal,Fjordbris AS,2019-09-04,,45500,Active
+2187,Sara Skisse,Nordlys Verksted AS,2018-08-30,2026-11-30,52000,Ended
+2188,Aksel Påfunn,Tindebrus AS,2023-05-04,,47500,Active
+2189,Ingrid Påfunn,Fjordbris AS,2018-06-27,,,Active
+2190,Thea Fiktiv,Lyngheia Kantine AS,2022-12-08,2026-10-21,56500,Ended
+2191,Henrik Øvelse,Nordlys Verksted AS,2022-03-03,,57500,Active
+2192,Henrik Mønster,Solsiden Drift AS,2024-09-10,,49500,Active
+2193,Filip Øvelse,Tindebrus AS,2026-04-13,,,Active
+2194,Thea Skisse,Tindebrus AS,2024-08-24,,51500,Active
+2195,Thea Prøve,Fjordbris AS,2024-01-10,,49000,Active
+2196,Ingrid Mønster,Fjordbris AS,2019-10-14,,54500,Active
+2197,Jakob Skisse,Fjordbris AS,2016-06-26,,52500,Active
+2198,Ingrid Øvelse,Fjordbris AS,2020-09-11,,40000,Active
+2199,Oskar Mønster,Tindebrus AS,2016-11-30,,61500,Active
+2200,Oskar Utkast,Tindebrus AS,2026-04-07,,50500,Active
+2201,Ingrid Utkast,Tindebrus AS,2018-10-30,,54500,Active
+2202,Ingrid Testmann,Fjordbris AS,2019-08-20,2026-10-21,55000,Ended
+2203,Jonas Mønster,Solsiden Drift AS,2021-12-17,,42000,Active
+2204,Filip Eksempel,Fjordbris AS,2020-05-06,,41000,Active
+2205,Noah Fiktiv,Lyngheia Kantine AS,2018-08-10,,36500,Active
+2206,Jonas Mønster,Tindebrus AS,2024-11-01,,61000,Active
+2207,Maja Skisse,Nordlys Verksted AS,2024-12-02,,38000,Active
+2208,Aksel Testmann,Fjordbris AS,2018-12-15,,38500,Active
+2209,Jakob Skisse,Nordlys Verksted AS,2024-04-20,,59500,Active
+2210,Maja Eksempel,Tindebrus AS,2022-11-15,,52000,Active
+2211,Sofie Mønster,Tindebrus AS,2016-02-22,,54000,Active
+2212,Lukas Eksempel,Tindebrus AS,2018-06-04,,48000,Active
+2213,Ingrid Prøve,Solsiden Drift AS,2021-08-05,,45500,Active
+2214,Ingrid Utkast,Fjordbris AS,2020-08-27,,40500,Active
+2215,Henrik Utkast,Tindebrus AS,2021-09-09,,50500,Active
+2216,Jonas Testmann,Tindebrus AS,2019-04-05,,60500,Active
+2217,Filip Utkast,Lyngheia Kantine AS,2018-03-06,2026-11-20,51000,Ended
+2218,Aksel Skisse,Fjordbris AS,2025-07-29,,48500,Active
+2219,Amalie Eksempel,Tindebrus AS,2022-06-26,,57500,Active
+2220,Thea Utkast,Fjordbris AS,2018-09-30,,47000,Active
+2221,Amalie Eksempel,Fjordbris AS,2025-02-19,,46500,Active
+2222,Thea Skisse,Nordlys Verksted AS,2025-12-20,,47500,Active
+2223,Filip Prøve,Tindebrus AS,2026-01-10,,,Active
+2224,Sara Øvelse,Nordlys Verksted AS,2021-04-02,,51500,Active
+2225,Leah Påfunn,Tindebrus AS,2023-11-15,,40500,Active
+2226,Jonas Øvelse,Tindebrus AS,2025-10-28,,61500,Active
+2227,Nora Utkast,Solsiden Drift AS,2017-08-01,,41500,Active
+2228,Jonas Øvelse,Solsiden Drift AS,2016-09-08,,52000,Active
+2229,Aksel Utkast,Tindebrus AS,2025-06-14,,60500,Active
+2230,Maja Utkast,Fjordbris AS,2016-07-02,,46000,Active
+2231,Ingrid Fiktiv,Fjordbris AS,2020-11-25,,40500,Active
+2232,Sofie Øvelse,Nordlys Verksted AS,2022-09-01,,48500,Active
+2233,Henrik Demodal,Solsiden Drift AS,2017-03-08,,47500,Active
+2234,Lukas Øvelse,Fjordbris AS,2023-06-14,,54000,Active
+2235,Amalie Modell,Fjordbris AS,2022-10-05,,59000,Active
+2236,Emil Skisse,Fjordbris AS,2020-04-21,,49500,Active
+2237,Oskar Modell,Solsiden Drift AS,2018-02-16,,44500,Active
+2238,Nora Øvelse,Solsiden Drift AS,2021-04-29,,37500,Active
+2239,Filip Utkast,Lyngheia Kantine AS,2020-12-03,,50500,Active
+2240,Sara Demodal,Tindebrus AS,2023-03-12,,40000,Active
+2241,Ella Demodal,Lyngheia Kantine AS,2023-03-02,,57500,Active
+2242,Aksel Eksempel,Lyngheia Kantine AS,2020-06-08,,53500,Active
+2243,Oskar Prøve,Fjordbris AS,2016-08-31,,55000,Active
+2244,Jonas Utkast,Lyngheia Kantine AS,2023-08-04,,46500,Active
+2245,Jonas Prøve,Nordlys Verksted AS,2020-01-16,,57500,Active
+2246,Filip Kladd,Fjordbris AS,2021-10-25,,51500,Active
+2247,Thea Fiktiv,Nordlys Verksted AS,2017-01-01,,61000,Active
+2248,Noah Skisse,Nordlys Verksted AS,2020-07-27,,,Active
+2249,Lukas Kladd,Fjordbris AS,2025-05-26,,47000,Active
+2250,Maja Påfunn,Solsiden Drift AS,2024-05-21,,37000,Active
+2251,Noah Demodal,Tindebrus AS,2017-10-29,,60500,Active
+2252,Thea Øvelse,Nordlys Verksted AS,2020-08-18,,52000,Active
+2253,Ingrid Påfunn,Tindebrus AS,2018-03-14,,60500,Active
+2254,Maja Eksempel,Lyngheia Kantine AS,2023-04-25,,,Active
+2255,Jonas Prøve,Tindebrus AS,2019-03-05,,50000,Active
+2256,Amalie Prøve,Fjordbris AS,2024-04-03,,42500,Active
+2257,Henrik Kladd,Lyngheia Kantine AS,2023-12-16,,40500,Active
+2258,Amalie Demodal,Fjordbris AS,2021-01-24,,58000,Active
+2259,Amalie Påfunn,Tindebrus AS,2017-11-23,,48000,Active
+2260,Aksel Demodal,Nordlys Verksted AS,2018-10-20,,41000,Active
+2261,Noah Utkast,Tindebrus AS,2024-12-02,,38500,Active
+2262,Emil Mønster,Lyngheia Kantine AS,2019-08-21,,36000,Active
+2263,Sofie Testmann,Nordlys Verksted AS,2022-12-05,,51000,Active
+2264,Emil Eksempel,Nordlys Verksted AS,2016-04-29,,46500,Active
+2265,Nora Utkast,Lyngheia Kantine AS,2017-09-07,,49500,Active
+2266,Maja Påfunn,Solsiden Drift AS,2016-10-28,,42500,Active
+2267,Jonas Påfunn,Fjordbris AS,2016-11-15,,44500,Active
+2268,Maja Skisse,Fjordbris AS,2017-06-26,,50500,Active
+2269,Sofie Fiktiv,Solsiden Drift AS,2024-03-02,,55000,Active
+2270,Ingrid Eksempel,Lyngheia Kantine AS,2023-09-15,,37000,Active
+2271,Ingrid Mønster,Fjordbris AS,2017-06-21,,48000,Active
+2272,Henrik Øvelse,Solsiden Drift AS,2021-09-21,,56000,Active
+2273,Oskar Påfunn,Fjordbris AS,2022-04-17,,60500,Active
+2274,Ella Mønster,Fjordbris AS,2024-04-28,,39500,Active
+2275,Jakob Prøve,Tindebrus AS,2025-09-01,,40000,Active
+2276,Aksel Mønster,Tindebrus AS,2018-05-22,,57000,Active
+2277,Henrik Fiktiv,Solsiden Drift AS,2018-04-09,,39000,Active
+2278,Aksel Skisse,Tindebrus AS,2022-12-03,,41000,Active
+2279,Amalie Skisse,Fjordbris AS,2017-06-02,,42000,Active
+2280,Filip Kladd,Tindebrus AS,2018-01-16,,43500,Active
+2281,Leah Modell,Fjordbris AS,2018-12-05,,60000,Active
+2282,Jonas Påfunn,Tindebrus AS,2023-06-29,,40000,Active
+2283,Sara Påfunn,Lyngheia Kantine AS,2018-03-31,,49000,Active
+2284,Henrik Prøve,Tindebrus AS,2017-01-21,,58000,Active
+2285,Amalie Utkast,Solsiden Drift AS,2025-04-12,,36000,Active
+2286,Filip Øvelse,Tindebrus AS,2018-07-19,2026-10-31,37000,Ended
+2287,Ingrid Mønster,Solsiden Drift AS,2021-08-24,,45000,Active
+2288,Filip Øvelse,Nordlys Verksted AS,2020-05-28,,39000,Active
+2289,Henrik Fiktiv,Lyngheia Kantine AS,2022-03-09,,57000,Active
+2290,Maja Mønster,Tindebrus AS,2018-04-10,,61000,Active
+2291,Jakob Påfunn,Tindebrus AS,2023-01-02,,47000,Active
+2292,Ella Testmann,Nordlys Verksted AS,2016-01-29,,43000,Active
+2293,Maja Skisse,Nordlys Verksted AS,2016-11-11,,43500,Active
+2294,Sofie Skisse,Nordlys Verksted AS,2021-09-26,,55000,Active
+2295,Noah Modell,Solsiden Drift AS,2024-06-06,,51000,Active
+2296,Nora Kladd,Fjordbris AS,2018-04-05,,48500,Active
+2297,Ingrid Modell,Fjordbris AS,2020-03-14,,36000,Active
+2298,Sofie Påfunn,Fjordbris AS,2025-01-27,,51500,Active
+2299,Sara Kladd,Tindebrus AS,2018-01-05,,44500,Active
+2300,Filip Utkast,Nordlys Verksted AS,2023-07-10,,52000,Active
+2301,Sofie Utkast,Solsiden Drift AS,2025-02-25,,54000,Active
+2302,Sara Fiktiv,Tindebrus AS,2019-05-18,,43500,Active
+2303,Henrik Eksempel,Fjordbris AS,2025-06-21,,41000,Active
+2304,Nora Utkast,Nordlys Verksted AS,2025-08-19,,48500,Active
+2305,Emil Skisse,Solsiden Drift AS,2018-08-03,,50000,Active
+2306,Sara Kladd,Tindebrus AS,2023-03-19,,58000,Active
+2307,Henrik Fiktiv,Solsiden Drift AS,2025-01-23,,60500,Active
+2308,Jonas Eksempel,Lyngheia Kantine AS,2019-08-15,,50500,Active
+2309,Sara Utkast,Nordlys Verksted AS,2020-07-21,,42000,Active
+2310,Emil Testmann,Nordlys Verksted AS,2024-07-01,,59000,Active
+2311,Sara Eksempel,Nordlys Verksted AS,2022-02-19,,51500,Active
+2312,Henrik Kladd,Nordlys Verksted AS,2024-06-23,,48000,Active
+2313,Sara Skisse,Nordlys Verksted AS,2016-09-27,,41500,Active
+2314,Leah Eksempel,Lyngheia Kantine AS,2018-06-03,,44000,Active
+2315,Emil Fiktiv,Fjordbris AS,2018-09-09,,42500,Active
+2316,Nora Mønster,Nordlys Verksted AS,2020-12-23,,43500,Active
+2317,Maja Testmann,Nordlys Verksted AS,2021-11-20,,57500,Active
+2318,Sara Prøve,Fjordbris AS,2020-06-27,,50000,Active
+2319,Oskar Fiktiv,Lyngheia Kantine AS,2026-01-22,,40000,Active
+2320,Amalie Utkast,Lyngheia Kantine AS,2019-12-12,,,Active
+2321,Noah Mønster,Lyngheia Kantine AS,2019-07-27,,38000,Active
+2322,Jonas Demodal,Nordlys Verksted AS,2024-08-12,,,Active
+2323,Ella Utkast,Solsiden Drift AS,2016-05-05,,43000,Active
+2324,Ella Kladd,Lyngheia Kantine AS,2024-06-29,,36500,Active
+2325,Jonas Mønster,Solsiden Drift AS,2020-05-11,,42000,Active
+2326,Filip Eksempel,Solsiden Drift AS,2017-05-06,,45000,Active
+2327,Nora Eksempel,Nordlys Verksted AS,2017-06-19,,54000,Active
+2328,Amalie Utkast,Nordlys Verksted AS,2018-09-11,,59500,Active
+2329,Jakob Testmann,Solsiden Drift AS,2016-05-27,,37500,Active
+2330,Maja Eksempel,Nordlys Verksted AS,2025-08-07,,51500,Active
+2331,Sara Demodal,Lyngheia Kantine AS,2023-07-07,,41500,Active
+2332,Nora Fiktiv,Nordlys Verksted AS,2021-11-12,,36000,Active
+2333,Amalie Mønster,Solsiden Drift AS,2019-02-04,,53000,Active
+2334,Emil Prøve,Nordlys Verksted AS,2021-03-02,,44500,Active
+2335,Jakob Prøve,Lyngheia Kantine AS,2022-10-05,,37000,Active
+2336,Jakob Fiktiv,Solsiden Drift AS,2022-04-26,,37500,Active
+2337,Noah Eksempel,Tindebrus AS,2022-01-18,,53500,Active
+2338,Oskar Testmann,Lyngheia Kantine AS,2024-09-12,,48500,Active
+2339,Henrik Påfunn,Lyngheia Kantine AS,2016-11-17,,44500,Active
+2340,Thea Fiktiv,Tindebrus AS,2022-06-03,,46500,Active
+2341,Aksel Mønster,Tindebrus AS,2022-02-15,,,Active
+2342,Sara Testmann,Fjordbris AS,2025-02-25,,49500,Active
+2343,Amalie Øvelse,Solsiden Drift AS,2021-01-06,,47500,Active
+2344,Filip Modell,Solsiden Drift AS,2025-08-27,,60000,Active
+2345,Amalie Testmann,Lyngheia Kantine AS,2017-10-26,,58000,Active
+2346,Filip Fiktiv,Nordlys Verksted AS,2018-03-08,,41000,Active
+2347,Aksel Mønster,Tindebrus AS,2018-08-27,,43500,Active
+2348,Jakob Testmann,Lyngheia Kantine AS,2021-07-08,,,Active
+2349,Ingrid Mønster,Solsiden Drift AS,2017-11-04,,48500,Active
+2350,Nora Kladd,Tindebrus AS,2019-12-29,2026-11-13,38000,Ended
+2351,Noah Testmann,Lyngheia Kantine AS,2016-11-26,,60000,Active
+2352,Oskar Kladd,Nordlys Verksted AS,2017-05-04,,58500,Active
+2353,Lukas Modell,Solsiden Drift AS,2021-08-28,,48000,Active
+2354,Thea Øvelse,Solsiden Drift AS,2018-11-16,,38000,Active
+2355,Jonas Testmann,Fjordbris AS,2023-09-23,,44000,Active
+2356,Filip Demodal,Fjordbris AS,2022-01-08,,49000,Active
+2357,Sofie Demodal,Solsiden Drift AS,2019-12-19,,50000,Active
+2358,Nora Demodal,Solsiden Drift AS,2017-03-27,,49000,Active
+2359,Lukas Eksempel,Solsiden Drift AS,2023-03-14,,46000,Active
+2360,Emil Modell,Solsiden Drift AS,2022-07-11,,46500,Active
+2361,Jonas Mønster,Solsiden Drift AS,2025-03-18,,41500,Active
+2362,Amalie Skisse,Fjordbris AS,2024-04-27,,37500,Active
+2363,Aksel Skisse,Fjordbris AS,2023-07-22,,60000,Active
+2364,Sara Demodal,Nordlys Verksted AS,2018-08-03,,38500,Active
+2365,Lukas Påfunn,Nordlys Verksted AS,2016-07-05,,40500,Active
+2366,Filip Påfunn,Lyngheia Kantine AS,2017-10-05,,42500,Active
+2367,Maja Øvelse,Nordlys Verksted AS,2019-12-17,,38000,Active
+2368,Sofie Demodal,Nordlys Verksted AS,2023-08-09,,59500,Active
+2369,Thea Kladd,Tindebrus AS,2018-05-17,,53500,Active
+2370,Maja Kladd,Fjordbris AS,2017-09-06,,47500,Active
+2371,Leah Påfunn,Lyngheia Kantine AS,2026-03-09,,39000,Active
+2372,Filip Mønster,Lyngheia Kantine AS,2019-04-26,2026-10-16,55000,Ended
+2373,Aksel Mønster,Lyngheia Kantine AS,2023-09-11,,37500,Active
+2374,Jonas Øvelse,Nordlys Verksted AS,2023-11-23,,41000,Active
+2375,Maja Skisse,Lyngheia Kantine AS,2016-01-10,,57000,Active
+2376,Lukas Mønster,Nordlys Verksted AS,2017-01-09,,38000,Active
+2377,Aksel Demodal,Tindebrus AS,2021-01-19,,37000,Active
+2378,Lukas Mønster,Lyngheia Kantine AS,2017-09-08,,48000,Active
+2379,Filip Skisse,Nordlys Verksted AS,2016-11-02,,50000,Active
+2380,Jakob Modell,Solsiden Drift AS,2026-04-25,,48000,Active
+2381,Jonas Kladd,Nordlys Verksted AS,2019-08-05,,58500,Active
+2382,Amalie Utkast,Lyngheia Kantine AS,2018-01-20,,44500,Active
+2383,Emil Utkast,Nordlys Verksted AS,2017-11-22,,44500,Active
+2384,Sara Utkast,Lyngheia Kantine AS,2023-05-25,,49000,Active
+2385,Sara Testmann,Lyngheia Kantine AS,2023-12-12,,58000,Active
+2386,Oskar Mønster,Lyngheia Kantine AS,2024-08-25,,52500,Active
+2387,Henrik Fiktiv,Fjordbris AS,2018-02-10,,56000,Active
+2388,Henrik Kladd,Nordlys Verksted AS,2017-08-14,,,Active
+2389,Filip Skisse,Fjordbris AS,2021-08-30,,41500,Active
+2390,Jakob Modell,Fjordbris AS,2018-06-18,,58000,Active
+2391,Oskar Øvelse,Lyngheia Kantine AS,2020-11-23,,38500,Active
+2392,Oskar Øvelse,Nordlys Verksted AS,2017-01-30,,49500,Active
+2393,Henrik Demodal,Nordlys Verksted AS,2020-08-27,,38500,Active
+2394,Jakob Øvelse,Solsiden Drift AS,2019-09-11,,42500,Active
+2395,Sara Demodal,Fjordbris AS,2022-04-05,,48500,Active
+2396,Aksel Skisse,Fjordbris AS,2023-02-08,,51000,Active
+2397,Oskar Mønster,Tindebrus AS,2021-12-17,,37500,Active
+2398,Maja Påfunn,Nordlys Verksted AS,2024-03-11,,55000,Active
+2399,Thea Eksempel,Solsiden Drift AS,2022-03-25,,58500,Active
+2400,Noah Skisse,Nordlys Verksted AS,2018-05-29,,55000,Active
+2401,Sara Eksempel,Lyngheia Kantine AS,2025-04-22,,43000,Active
+2402,Leah Påfunn,Fjordbris AS,2025-05-26,,43500,Active
+2403,Thea Modell,Tindebrus AS,2023-04-24,,61500,Active
+2404,Emil Øvelse,Solsiden Drift AS,2016-09-18,,37000,Active
+2405,Nora Fiktiv,Solsiden Drift AS,2019-02-01,,45000,Active
+2406,Sara Øvelse,Solsiden Drift AS,2020-07-17,,55000,Active
+2407,Noah Prøve,Fjordbris AS,2021-06-09,,60500,Active
+2408,Nora Prøve,Solsiden Drift AS,2018-12-23,,61000,Active
+2409,Nora Modell,Nordlys Verksted AS,2019-03-16,,47500,Active
+2410,Sofie Øvelse,Nordlys Verksted AS,2016-08-04,,50500,Active
+2411,Emil Modell,Nordlys Verksted AS,2017-12-31,,49000,Active
+2412,Thea Modell,Lyngheia Kantine AS,2021-08-23,2026-10-31,53500,Ended
+2413,Henrik Skisse,Fjordbris AS,2023-07-30,,36000,Active
+2414,Maja Påfunn,Lyngheia Kantine AS,2020-06-28,,46500,Active
+2415,Maja Modell,Fjordbris AS,2025-09-16,,45000,Active
+2416,Ella Øvelse,Lyngheia Kantine AS,2024-12-06,,48500,Active
+2417,Jonas Prøve,Tindebrus AS,2019-05-03,,47500,Active
+2418,Amalie Prøve,Lyngheia Kantine AS,2017-01-04,,49000,Active
+2419,Ella Utkast,Nordlys Verksted AS,2018-11-17,,59500,Active
+2420,Henrik Utkast,Solsiden Drift AS,2026-04-28,,61500,Active
+2421,Filip Kladd,Nordlys Verksted AS,2017-10-02,,48500,Active
+2422,Nora Fiktiv,Tindebrus AS,2022-07-15,,45500,Active
+2423,Ella Kladd,Solsiden Drift AS,2021-05-08,,58500,Active
+2424,Oskar Fiktiv,Fjordbris AS,2018-12-22,,44500,Active
+2425,Thea Skisse,Nordlys Verksted AS,2021-06-30,,36500,Active
+2426,Nora Fiktiv,Nordlys Verksted AS,2022-02-13,2026-10-31,48000,Ended
+2427,Amalie Fiktiv,Lyngheia Kantine AS,2018-02-03,,,Active
+2428,Emil Skisse,Solsiden Drift AS,2024-01-09,,38000,Active
+2429,Henrik Utkast,Solsiden Drift AS,2020-07-05,,54500,Active
+2430,Nora Skisse,Nordlys Verksted AS,2022-07-26,,56500,Active
+2431,Amalie Prøve,Fjordbris AS,2024-05-14,,52000,Active
+2432,Emil Demodal,Solsiden Drift AS,2026-02-02,,43000,Active
+2433,Oskar Øvelse,Tindebrus AS,2021-02-16,,47000,Active
+2434,Amalie Testmann,Fjordbris AS,2016-12-01,,46500,Active
+2435,Amalie Modell,Solsiden Drift AS,2016-09-30,,36000,Active
+2436,Amalie Demodal,Nordlys Verksted AS,2019-01-18,,44000,Active
+2437,Lukas Modell,Nordlys Verksted AS,2022-04-02,,61000,Active
+2438,Jonas Utkast,Fjordbris AS,2017-09-14,,,Active
+2439,Filip Mønster,Solsiden Drift AS,2018-02-01,,57000,Active
+2440,Sara Modell,Tindebrus AS,2016-09-04,,45500,Active
+2441,Leah Utkast,Tindebrus AS,2026-02-12,,52000,Active
+2442,Amalie Eksempel,Nordlys Verksted AS,2020-08-07,,59000,Active
+2443,Nora Utkast,Fjordbris AS,2019-07-21,,42000,Active
+2444,Henrik Eksempel,Tindebrus AS,2025-04-01,,49500,Active
+2445,Noah Kladd,Solsiden Drift AS,2017-11-14,,61000,Active
+2446,Jakob Påfunn,Tindebrus AS,2020-06-15,,,Active
+2447,Filip Skisse,Fjordbris AS,2016-04-11,,44500,Active
+2448,Ella Kladd,Solsiden Drift AS,2024-03-27,,41500,Active
+2449,Maja Testmann,Nordlys Verksted AS,2019-09-18,,60000,Active
+2450,Henrik Modell,Lyngheia Kantine AS,2023-06-27,,39000,Active
+2451,Noah Testmann,Nordlys Verksted AS,2022-02-16,,,Active
+2452,Jonas Fiktiv,Tindebrus AS,2016-11-05,,37500,Active
+2453,Thea Mønster,Fjordbris AS,2024-02-03,,43500,Active
+2454,Noah Fiktiv,Nordlys Verksted AS,2024-12-23,2026-10-21,43000,Ended
+2455,Henrik Utkast,Nordlys Verksted AS,2026-05-05,,39000,Active
+2456,Lukas Utkast,Tindebrus AS,2019-06-14,,47000,Active
+2457,Henrik Skisse,Lyngheia Kantine AS,2020-05-18,,37000,Active
+2458,Ella Eksempel,Lyngheia Kantine AS,2018-08-09,,52500,Active
+2459,Maja Prøve,Nordlys Verksted AS,2023-01-25,,56000,Active
+2460,Nora Eksempel,Nordlys Verksted AS,2024-11-05,,46000,Active
+2461,Leah Utkast,Nordlys Verksted AS,2019-07-11,,50000,Active
+2462,Filip Øvelse,Lyngheia Kantine AS,2024-07-20,,39000,Active
+2463,Jakob Øvelse,Lyngheia Kantine AS,2017-04-15,,51000,Active
+2464,Sara Testmann,Fjordbris AS,2020-10-25,,48000,Active
+2465,Oskar Kladd,Solsiden Drift AS,2016-11-04,,49500,Active
+2466,Emil Øvelse,Lyngheia Kantine AS,2019-01-13,,42000,Active
+2467,Sara Fiktiv,Solsiden Drift AS,2017-11-27,,44000,Active
+2468,Jonas Kladd,Lyngheia Kantine AS,2023-06-29,,39500,Active
+2469,Nora Skisse,Fjordbris AS,2025-02-08,,58500,Active
+2470,Leah Fiktiv,Fjordbris AS,2025-10-12,,59000,Active
+2471,Ella Eksempel,Fjordbris AS,2022-03-03,,53500,Active
+2472,Jakob Øvelse,Fjordbris AS,2023-03-12,,,Active
+2473,Thea Eksempel,Solsiden Drift AS,2020-02-09,,54500,Active
+2474,Lukas Påfunn,Solsiden Drift AS,2018-04-10,,46500,Active
+2475,Lukas Utkast,Nordlys Verksted AS,2024-04-21,,42000,Active
+2476,Ingrid Mønster,Nordlys Verksted AS,2021-03-24,,36000,Active
+2477,Sofie Demodal,Tindebrus AS,2021-08-16,,61000,Active
+2478,Amalie Øvelse,Solsiden Drift AS,2017-09-03,,,Active
+2479,Ingrid Skisse,Solsiden Drift AS,2018-03-27,,38500,Active
+2480,Amalie Testmann,Tindebrus AS,2023-10-07,,44500,Active
+2481,Amalie Mønster,Lyngheia Kantine AS,2019-07-05,,37000,Active
+2482,Nora Kladd,Fjordbris AS,2018-10-21,,,Active
+2483,Ingrid Fiktiv,Tindebrus AS,2016-08-26,,56000,Active
+2484,Noah Modell,Tindebrus AS,2024-03-24,,58000,Active
+2485,Jonas Demodal,Solsiden Drift AS,2016-03-10,,41000,Active
+2486,Maja Kladd,Solsiden Drift AS,2023-03-18,,59000,Active
+2487,Lukas Skisse,Solsiden Drift AS,2025-09-11,,37000,Active
+2488,Filip Testmann,Solsiden Drift AS,2020-06-03,,41500,Active
+2489,Henrik Eksempel,Nordlys Verksted AS,2017-11-30,,61000,Active
+2490,Sara Påfunn,Fjordbris AS,2018-05-26,,43000,Active
+2491,Henrik Påfunn,Solsiden Drift AS,2019-07-11,,39500,Active
+2492,Sofie Fiktiv,Fjordbris AS,2024-02-15,,42500,Active
+2493,Noah Testmann,Tindebrus AS,2019-09-29,,54000,Active
+2494,Sofie Utkast,Lyngheia Kantine AS,2023-11-12,,44000,Active
+2495,Ingrid Mønster,Nordlys Verksted AS,2016-07-03,,45000,Active
+2496,Sofie Påfunn,Nordlys Verksted AS,2016-06-28,,40000,Active
+2497,Filip Øvelse,Lyngheia Kantine AS,2019-07-18,,46500,Active
+2498,Lukas Kladd,Tindebrus AS,2021-03-09,,52000,Active
+2499,Amalie Øvelse,Nordlys Verksted AS,2025-02-16,,49500,Active
+2500,Lukas Utkast,Solsiden Drift AS,2022-12-10,,51000,Active
+2501,Thea Mønster,Lyngheia Kantine AS,2017-11-01,,50000,Active
+2502,Emil Skisse,Tindebrus AS,2017-09-08,,46500,Active
+2503,Ingrid Prøve,Fjordbris AS,2017-04-03,,47000,Active
+2504,Jakob Øvelse,Nordlys Verksted AS,2024-03-21,,40000,Active
+2505,Jonas Øvelse,Solsiden Drift AS,2017-05-30,,57000,Active
+2506,Filip Utkast,Fjordbris AS,2024-12-23,,36500,Active
+2507,Noah Skisse,Nordlys Verksted AS,2022-06-17,,50500,Active
+2508,Thea Kladd,Nordlys Verksted AS,2020-11-16,,37500,Active
+2509,Nora Utkast,Tindebrus AS,2025-10-09,,42500,Active
+2510,Maja Testmann,Solsiden Drift AS,2024-03-17,,43500,Active
+2511,Ella Utkast,Fjordbris AS,2016-11-21,,41000,Active
+2512,Maja Skisse,Nordlys Verksted AS,2017-08-07,,46000,Active
+2513,Ingrid Prøve,Tindebrus AS,2021-12-06,,53500,Active
+2514,Ella Påfunn,Solsiden Drift AS,2025-02-03,,56500,Active
+2515,Aksel Påfunn,Fjordbris AS,2021-06-26,,58500,Active
+2516,Sofie Demodal,Nordlys Verksted AS,2024-02-18,,60500,Active
+2517,Jonas Prøve,Tindebrus AS,2018-06-29,,43500,Active
+2518,Ella Øvelse,Nordlys Verksted AS,2021-03-16,,57000,Active
+2519,Emil Fiktiv,Tindebrus AS,2017-01-26,,39500,Active
+2520,Jonas Utkast,Tindebrus AS,2025-11-12,,,Active
+2521,Maja Testmann,Nordlys Verksted AS,2020-12-12,,48500,Active
+2522,Jonas Kladd,Nordlys Verksted AS,2021-07-20,,53500,Active
+2523,Leah Mønster,Fjordbris AS,2022-12-16,,43000,Active
+2524,Sofie Utkast,Lyngheia Kantine AS,2019-07-11,,50000,Active
+2525,Sofie Skisse,Fjordbris AS,2025-09-17,,42500,Active
+2526,Nora Demodal,Solsiden Drift AS,2016-02-19,,43500,Active
+2527,Amalie Demodal,Solsiden Drift AS,2016-09-18,,38500,Active
+2528,Sara Mønster,Nordlys Verksted AS,2021-04-24,,54500,Active
+2529,Oskar Kladd,Tindebrus AS,2025-05-27,,49000,Active
+2530,Nora Prøve,Nordlys Verksted AS,2020-11-20,,41000,Active
+2531,Amalie Påfunn,Nordlys Verksted AS,2016-06-03,,52000,Active
+2532,Noah Kladd,Nordlys Verksted AS,2023-03-13,,47500,Active
+2533,Henrik Skisse,Solsiden Drift AS,2026-01-17,,46500,Active
+2534,Ingrid Utkast,Nordlys Verksted AS,2020-07-20,,38500,Active
+2535,Ingrid Demodal,Tindebrus AS,2023-03-15,,52500,Active
+2536,Leah Prøve,Nordlys Verksted AS,2024-05-19,,50000,Active
+2537,Thea Demodal,Tindebrus AS,2025-02-21,,46000,Active
+2538,Sara Eksempel,Tindebrus AS,2020-03-11,,43000,Active
+2539,Thea Utkast,Fjordbris AS,2020-05-19,,61000,Active
+2540,Jonas Testmann,Fjordbris AS,2022-08-16,,37000,Active
+2541,Noah Øvelse,Nordlys Verksted AS,2016-02-12,,46500,Active
+2542,Emil Utkast,Nordlys Verksted AS,2019-09-22,,58500,Active
+2543,Sara Skisse,Solsiden Drift AS,2026-04-17,,61500,Active
+2544,Maja Modell,Nordlys Verksted AS,2022-03-25,,36000,Active
+2545,Nora Prøve,Nordlys Verksted AS,2020-06-30,,,Active
+2546,Filip Modell,Nordlys Verksted AS,2019-11-22,,49500,Active
+2547,Sofie Påfunn,Tindebrus AS,2025-12-21,,61500,Active
+2548,Maja Kladd,Lyngheia Kantine AS,2017-04-02,,55500,Active
+2549,Lukas Prøve,Lyngheia Kantine AS,2022-07-21,,38000,Active
+2550,Jakob Utkast,Fjordbris AS,2025-05-01,,45500,Active
+2551,Amalie Skisse,Fjordbris AS,2024-05-11,,54000,Active
+2552,Leah Modell,Lyngheia Kantine AS,2019-07-21,2026-10-31,49500,Ended
+2553,Ingrid Eksempel,Fjordbris AS,2016-11-19,,41000,Active
+2554,Jakob Testmann,Solsiden Drift AS,2024-03-16,,41500,Active
+2555,Jakob Påfunn,Fjordbris AS,2025-05-21,,46000,Active
+2556,Jonas Demodal,Tindebrus AS,2018-05-28,,58000,Active
+2557,Maja Prøve,Nordlys Verksted AS,2021-01-11,,45000,Active
+2558,Sofie Eksempel,Nordlys Verksted AS,2016-01-17,,56000,Active
+2559,Leah Påfunn,Lyngheia Kantine AS,2017-10-04,,51000,Active
+2560,Jakob Modell,Fjordbris AS,2017-09-26,,56000,Active
+2561,Filip Utkast,Solsiden Drift AS,2016-10-15,,41000,Active
+2562,Jonas Demodal,Fjordbris AS,2024-06-09,,57000,Active
+2563,Aksel Kladd,Lyngheia Kantine AS,2019-02-02,,42500,Active
+2564,Aksel Demodal,Lyngheia Kantine AS,2025-02-10,,49500,Active
+2565,Sofie Testmann,Solsiden Drift AS,2022-09-28,,55500,Active
+2566,Oskar Mønster,Lyngheia Kantine AS,2022-02-07,,57500,Active
+2567,Sofie Demodal,Fjordbris AS,2025-07-24,,50000,Active
+2568,Maja Kladd,Solsiden Drift AS,2020-03-15,,58500,Active
+2569,Nora Prøve,Lyngheia Kantine AS,2017-11-03,,51500,Active
+2570,Leah Kladd,Nordlys Verksted AS,2021-07-17,,,Active
+2571,Jonas Øvelse,Solsiden Drift AS,2018-08-28,,59500,Active
+2572,Nora Mønster,Fjordbris AS,2021-11-20,,36000,Active
+2573,Aksel Påfunn,Solsiden Drift AS,2020-03-09,,,Active
+2574,Aksel Mønster,Tindebrus AS,2022-08-27,,51000,Active
+2575,Lukas Utkast,Nordlys Verksted AS,2023-11-17,,47000,Active
+2576,Oskar Demodal,Nordlys Verksted AS,2018-06-18,,37000,Active
+2577,Lukas Eksempel,Tindebrus AS,2022-12-23,,50500,Active
+2578,Lukas Påfunn,Tindebrus AS,2023-11-28,,57500,Active
+2579,Filip Kladd,Fjordbris AS,2020-02-21,,45000,Active
+2580,Sofie Påfunn,Lyngheia Kantine AS,2022-07-13,,53500,Active
+2581,Jonas Eksempel,Fjordbris AS,2026-05-26,,41500,Active
+2582,Amalie Demodal,Nordlys Verksted AS,2023-03-12,,49000,Active
+2583,Emil Utkast,Fjordbris AS,2020-12-11,,52000,Active
+2584,Emil Påfunn,Tindebrus AS,2019-10-12,,56000,Active
+2585,Henrik Skisse,Tindebrus AS,2025-03-22,,45500,Active
+2586,Henrik Modell,Nordlys Verksted AS,2017-12-15,,52000,Active
+2587,Sara Testmann,Fjordbris AS,2017-12-26,,52000,Active
+2588,Nora Skisse,Nordlys Verksted AS,2021-08-21,,44000,Active
+2589,Ella Eksempel,Solsiden Drift AS,2023-08-09,,54500,Active
+2590,Aksel Mønster,Lyngheia Kantine AS,2026-05-28,,48000,Active
+2591,Ella Skisse,Tindebrus AS,2022-07-27,,54000,Active
+2592,Henrik Fiktiv,Tindebrus AS,2018-11-15,,37000,Active
+2593,Sofie Modell,Tindebrus AS,2021-07-30,,51000,Active
+2594,Filip Utkast,Nordlys Verksted AS,2017-08-18,,51000,Active
+2595,Ingrid Testmann,Lyngheia Kantine AS,2023-12-07,,36500,Active
+2596,Sofie Skisse,Fjordbris AS,2025-08-24,,59500,Active
+2597,Amalie Kladd,Lyngheia Kantine AS,2021-01-18,,44000,Active
+2598,Noah Kladd,Solsiden Drift AS,2022-09-12,,55500,Active
+2599,Maja Modell,Tindebrus AS,2019-07-08,,36500,Active
+2600,Lukas Eksempel,Solsiden Drift AS,2023-05-06,,42000,Active
+2601,Jonas Utkast,Solsiden Drift AS,2019-06-27,,43500,Active
+2602,Emil Skisse,Fjordbris AS,2017-04-17,,42000,Active
+2603,Lukas Demodal,Nordlys Verksted AS,2016-02-16,,54000,Active
+2604,Ella Påfunn,Solsiden Drift AS,2023-05-12,,43000,Active
+2605,Thea Modell,Nordlys Verksted AS,2024-05-25,,56500,Active
+2606,Amalie Påfunn,Fjordbris AS,2019-05-08,2026-11-13,55000,Ended
+2607,Ella Mønster,Lyngheia Kantine AS,2019-10-25,,46000,Active
+2608,Jonas Demodal,Tindebrus AS,2022-12-28,,37500,Active
+2609,Nora Modell,Tindebrus AS,2017-08-21,,37500,Active
+2610,Filip Skisse,Fjordbris AS,2023-08-15,,50500,Active
+2611,Nora Kladd,Nordlys Verksted AS,2019-05-02,,56500,Active
+2612,Jonas Modell,Solsiden Drift AS,2022-02-03,,36000,Active
+2613,Jonas Øvelse,Nordlys Verksted AS,2023-07-25,,43000,Active
+2614,Sara Utkast,Solsiden Drift AS,2024-01-04,,55000,Active
+2615,Emil Skisse,Tindebrus AS,2018-01-08,,57000,Active
+2616,Amalie Testmann,Tindebrus AS,2018-04-13,,42000,Active
+2617,Ingrid Påfunn,Fjordbris AS,2020-12-29,,,Active
+2618,Aksel Testmann,Solsiden Drift AS,2021-10-19,,57000,Active
+2619,Lukas Modell,Solsiden Drift AS,2024-09-08,,37000,Active
+2620,Leah Øvelse,Lyngheia Kantine AS,2021-09-19,,48000,Active
+2621,Sara Demodal,Tindebrus AS,2022-03-08,,43500,Active
+2622,Noah Mønster,Tindebrus AS,2022-11-13,,61000,Active
+2623,Ella Fiktiv,Nordlys Verksted AS,2024-11-25,2026-11-30,48000,Ended
+2624,Ella Kladd,Nordlys Verksted AS,2020-04-02,,50500,Active
+2625,Sara Kladd,Lyngheia Kantine AS,2024-04-18,,37000,Active
+2626,Filip Modell,Lyngheia Kantine AS,2023-07-23,,,Active
+2627,Henrik Testmann,Fjordbris AS,2024-01-03,,50000,Active
+2628,Ella Prøve,Nordlys Verksted AS,2017-02-06,,47000,Active
+2629,Nora Påfunn,Tindebrus AS,2025-12-16,,54500,Active
+2630,Lukas Prøve,Nordlys Verksted AS,2016-04-03,,39500,Active
+2631,Leah Eksempel,Solsiden Drift AS,2018-01-08,,55000,Active
+2632,Ingrid Fiktiv,Lyngheia Kantine AS,2023-06-18,,42500,Active
+2633,Nora Modell,Fjordbris AS,2017-05-12,,39500,Active
+2634,Jakob Modell,Tindebrus AS,2024-04-07,,,Active
+2635,Ingrid Fiktiv,Solsiden Drift AS,2016-04-16,,41000,Active
+2636,Lukas Kladd,Fjordbris AS,2016-10-21,,46000,Active
+2637,Amalie Kladd,Lyngheia Kantine AS,2024-02-09,2026-11-30,58000,Ended
+2638,Henrik Modell,Fjordbris AS,2020-01-09,,53500,Active
+2639,Jakob Prøve,Nordlys Verksted AS,2019-02-20,,60000,Active
+2640,Ella Modell,Tindebrus AS,2019-04-27,,47500,Active
+2641,Filip Testmann,Solsiden Drift AS,2020-02-10,,53000,Active
+2642,Nora Testmann,Tindebrus AS,2017-10-27,,48500,Active
+2643,Filip Testmann,Lyngheia Kantine AS,2020-10-13,,37000,Active
+2644,Oskar Prøve,Solsiden Drift AS,2023-12-12,,48500,Active
+2645,Ingrid Utkast,Nordlys Verksted AS,2020-09-17,,47500,Active
+2646,Emil Modell,Tindebrus AS,2018-03-01,,38500,Active
+2647,Emil Fiktiv,Solsiden Drift AS,2021-04-11,,49500,Active
+2648,Ingrid Påfunn,Fjordbris AS,2020-12-12,,48500,Active
+2649,Emil Utkast,Tindebrus AS,2017-01-25,,,Active
+2650,Henrik Skisse,Lyngheia Kantine AS,2023-03-10,,56500,Active
+2651,Aksel Eksempel,Fjordbris AS,2023-05-08,,38500,Active
+2652,Emil Testmann,Solsiden Drift AS,2023-10-17,,55500,Active
+2653,Jonas Utkast,Lyngheia Kantine AS,2025-05-02,,51000,Active
+2654,Noah Testmann,Nordlys Verksted AS,2023-02-21,,54500,Active
+2655,Sofie Kladd,Lyngheia Kantine AS,2025-10-28,,44000,Active
+2656,Jonas Kladd,Nordlys Verksted AS,2019-09-01,,49500,Active
+2657,Leah Utkast,Nordlys Verksted AS,2022-08-28,,52000,Active
+2658,Emil Øvelse,Lyngheia Kantine AS,2016-03-04,,,Active
+2659,Sofie Fiktiv,Nordlys Verksted AS,2020-03-25,,55500,Active
+2660,Filip Testmann,Tindebrus AS,2020-10-24,,46500,Active
+2661,Lukas Øvelse,Solsiden Drift AS,2022-04-07,,51000,Active
+2662,Thea Kladd,Fjordbris AS,2018-04-25,,52000,Active
+2663,Ingrid Kladd,Solsiden Drift AS,2018-02-20,,43500,Active
+2664,Sara Prøve,Solsiden Drift AS,2019-04-10,,41000,Active
+2665,Noah Modell,Nordlys Verksted AS,2020-02-14,,57500,Active
+2666,Henrik Øvelse,Fjordbris AS,2021-01-06,,54000,Active
+2667,Henrik Øvelse,Solsiden Drift AS,2021-03-14,,40500,Active
+2668,Aksel Kladd,Solsiden Drift AS,2025-06-05,,36500,Active
+2669,Henrik Mønster,Nordlys Verksted AS,2016-02-29,2026-10-31,43500,Ended
+2670,Oskar Mønster,Nordlys Verksted AS,2025-04-26,,61500,Active
+2671,Ella Prøve,Solsiden Drift AS,2017-12-16,,48500,Active
+2672,Ella Øvelse,Tindebrus AS,2024-03-25,,50500,Active
+2673,Ingrid Eksempel,Lyngheia Kantine AS,2018-09-12,,48000,Active
+2674,Jakob Eksempel,Lyngheia Kantine AS,2024-10-12,,46000,Active
+2675,Ella Mønster,Fjordbris AS,2017-01-24,,57500,Active
+2676,Sara Eksempel,Lyngheia Kantine AS,2024-06-11,,38000,Active
+2677,Henrik Modell,Tindebrus AS,2026-03-11,,61500,Active
+2678,Emil Utkast,Nordlys Verksted AS,2025-09-18,,58000,Active
+2679,Ella Testmann,Tindebrus AS,2016-06-03,2026-10-31,41000,Ended
+2680,Jonas Kladd,Lyngheia Kantine AS,2023-04-20,,49500,Active
+2681,Leah Utkast,Solsiden Drift AS,2023-12-29,,51000,Active
+2682,Jakob Testmann,Tindebrus AS,2022-03-02,,39500,Active
+2683,Lukas Modell,Nordlys Verksted AS,2018-08-27,,52500,Active
+2684,Ingrid Øvelse,Lyngheia Kantine AS,2020-05-18,,,Active
+2685,Filip Mønster,Fjordbris AS,2020-05-05,,51500,Active
+2686,Jonas Skisse,Lyngheia Kantine AS,2023-08-23,,49500,Active
+2687,Thea Kladd,Lyngheia Kantine AS,2017-04-20,,,Active
+2688,Jonas Utkast,Fjordbris AS,2022-11-21,,42000,Active
+2689,Jonas Modell,Tindebrus AS,2021-04-21,,52000,Active
+2690,Aksel Skisse,Nordlys Verksted AS,2016-06-25,,53000,Active
+2691,Jonas Skisse,Fjordbris AS,2017-02-01,,46000,Active
+2692,Jonas Testmann,Tindebrus AS,2017-12-26,,43500,Active
+2693,Ingrid Demodal,Lyngheia Kantine AS,2026-05-16,,61500,Active
+2694,Sofie Øvelse,Solsiden Drift AS,2025-05-17,,51500,Active
+2695,Noah Kladd,Nordlys Verksted AS,2022-06-28,,56000,Active
+2696,Oskar Påfunn,Solsiden Drift AS,2019-05-02,2026-11-30,55000,Ended
+2697,Emil Skisse,Solsiden Drift AS,2018-08-08,,45500,Active
+2698,Henrik Demodal,Nordlys Verksted AS,2016-08-15,,54000,Active
+2699,Leah Testmann,Solsiden Drift AS,2021-12-13,,59500,Active
+2700,Filip Øvelse,Fjordbris AS,2023-06-28,,51500,Active
+2701,Oskar Modell,Tindebrus AS,2024-10-02,,51000,Active
+2702,Lukas Øvelse,Fjordbris AS,2019-03-27,,52500,Active
+2703,Nora Mønster,Solsiden Drift AS,2020-03-04,,54500,Active
+2704,Maja Påfunn,Tindebrus AS,2022-12-27,,58000,Active
+2705,Sofie Påfunn,Solsiden Drift AS,2021-10-10,,47000,Active
+2706,Maja Modell,Fjordbris AS,2016-01-14,2026-10-16,58500,Ended
+2707,Sofie Eksempel,Fjordbris AS,2026-04-24,,51500,Active
+2708,Lukas Utkast,Lyngheia Kantine AS,2020-08-09,,54000,Active
+2709,Filip Prøve,Nordlys Verksted AS,2023-09-21,,58500,Active
+2710,Nora Testmann,Tindebrus AS,2016-01-08,,,Active
+2711,Thea Påfunn,Tindebrus AS,2024-02-13,,60500,Active
+2712,Nora Demodal,Fjordbris AS,2022-05-23,,61000,Active
+2713,Sara Fiktiv,Nordlys Verksted AS,2020-08-28,,39500,Active
+2714,Jonas Kladd,Lyngheia Kantine AS,2018-05-09,,40500,Active
+2715,Jonas Påfunn,Lyngheia Kantine AS,2021-10-21,,46500,Active
+2716,Noah Øvelse,Fjordbris AS,2017-01-24,,37500,Active
+2717,Thea Fiktiv,Tindebrus AS,2021-07-14,,,Active
+2718,Sofie Demodal,Lyngheia Kantine AS,2019-10-26,,40000,Active
+2719,Thea Påfunn,Solsiden Drift AS,2026-04-08,,49000,Active
+2720,Sara Demodal,Tindebrus AS,2017-01-16,,48500,Active
+2721,Sara Fiktiv,Tindebrus AS,2026-02-14,,38500,Active
+2722,Filip Testmann,Tindebrus AS,2018-10-05,,51000,Active
+2723,Lukas Påfunn,Solsiden Drift AS,2022-04-12,,55500,Active
+2724,Jakob Fiktiv,Tindebrus AS,2018-12-18,,50500,Active
+2725,Maja Kladd,Fjordbris AS,2022-09-20,,52500,Active
+2726,Sofie Kladd,Tindebrus AS,2023-03-24,,45500,Active
+2727,Thea Prøve,Nordlys Verksted AS,2019-07-27,,37000,Active
+2728,Thea Påfunn,Tindebrus AS,2023-03-22,,45000,Active
+2729,Thea Testmann,Nordlys Verksted AS,2024-04-26,2026-10-16,42500,Ended
+2730,Noah Skisse,Tindebrus AS,2024-06-23,,43500,Active
+2731,Maja Mønster,Lyngheia Kantine AS,2023-06-21,,61000,Active
+2732,Lukas Kladd,Fjordbris AS,2019-07-24,2026-11-30,52500,Ended
+2733,Jonas Påfunn,Tindebrus AS,2026-05-03,,51000,Active
+2734,Aksel Øvelse,Nordlys Verksted AS,2016-10-12,,60000,Active
+2735,Noah Kladd,Lyngheia Kantine AS,2022-10-31,,56000,Active
+2736,Thea Utkast,Fjordbris AS,2019-03-12,,54000,Active
+2737,Sara Eksempel,Tindebrus AS,2020-05-14,,54000,Active
+2738,Jonas Fiktiv,Solsiden Drift AS,2017-12-10,,53000,Active
+2739,Emil Prøve,Solsiden Drift AS,2018-12-04,,54000,Active
+2740,Filip Skisse,Fjordbris AS,2019-09-01,,47500,Active
+2741,Amalie Påfunn,Solsiden Drift AS,2017-06-26,,37500,Active
+2742,Sara Testmann,Solsiden Drift AS,2020-08-28,,42500,Active
+2743,Ella Demodal,Tindebrus AS,2021-05-30,,54500,Active
+2744,Henrik Demodal,Solsiden Drift AS,2021-03-22,,57500,Active
+2745,Aksel Kladd,Lyngheia Kantine AS,2023-03-19,,45000,Active
+2746,Filip Kladd,Nordlys Verksted AS,2022-03-20,,47000,Active
+2747,Leah Påfunn,Solsiden Drift AS,2017-08-13,,58500,Active
+2748,Henrik Testmann,Fjordbris AS,2019-10-06,,50500,Active
+2749,Oskar Fiktiv,Lyngheia Kantine AS,2022-06-13,,40500,Active
+2750,Nora Skisse,Tindebrus AS,2018-01-08,,49000,Active
+2751,Amalie Modell,Nordlys Verksted AS,2016-05-18,,,Active
+2752,Ella Påfunn,Solsiden Drift AS,2018-02-22,,57000,Active
+2753,Amalie Fiktiv,Tindebrus AS,2025-05-30,,52500,Active
+2754,Sofie Eksempel,Lyngheia Kantine AS,2020-12-10,,57000,Active
+2755,Jonas Fiktiv,Lyngheia Kantine AS,2019-02-16,,42000,Active
+2756,Ingrid Eksempel,Solsiden Drift AS,2026-03-14,,55000,Active
+2757,Oskar Eksempel,Solsiden Drift AS,2021-05-20,,45500,Active
+2758,Maja Prøve,Tindebrus AS,2022-01-17,,40000,Active
+2759,Ingrid Modell,Nordlys Verksted AS,2022-08-11,,58500,Active
+2760,Henrik Skisse,Nordlys Verksted AS,2020-09-07,,45000,Active
+2761,Leah Kladd,Solsiden Drift AS,2026-02-10,2026-10-31,39000,Ended
+2762,Amalie Påfunn,Tindebrus AS,2018-10-21,,54500,Active
+2763,Ella Modell,Solsiden Drift AS,2024-04-10,2026-11-20,60500,Ended
+2764,Emil Prøve,Solsiden Drift AS,2020-02-12,,49500,Active
+2765,Jonas Øvelse,Fjordbris AS,2018-11-23,,46000,Active
+2766,Ingrid Testmann,Lyngheia Kantine AS,2017-07-16,,41500,Active
+2767,Aksel Øvelse,Solsiden Drift AS,2024-05-20,,54000,Active
+2768,Filip Modell,Tindebrus AS,2022-10-17,,59500,Active
+2769,Noah Øvelse,Fjordbris AS,2025-03-17,,39000,Active
+2770,Maja Påfunn,Nordlys Verksted AS,2024-09-06,,44000,Active
+2771,Ella Eksempel,Fjordbris AS,2023-01-13,,50500,Active
+2772,Filip Skisse,Fjordbris AS,2020-04-02,,42000,Active
+2773,Jakob Eksempel,Solsiden Drift AS,2024-05-16,,56500,Active
+2774,Leah Mønster,Fjordbris AS,2016-06-04,,47500,Active
+2775,Emil Utkast,Nordlys Verksted AS,2020-01-31,,39000,Active
+2776,Ella Prøve,Nordlys Verksted AS,2025-05-14,,40000,Active
+2777,Nora Testmann,Solsiden Drift AS,2023-04-24,,46500,Active
+2778,Amalie Kladd,Tindebrus AS,2017-04-17,,51000,Active
+2779,Emil Kladd,Tindebrus AS,2018-10-03,,40000,Active
+2780,Noah Testmann,Lyngheia Kantine AS,2024-09-03,,58500,Active
+2781,Lukas Mønster,Solsiden Drift AS,2020-05-04,,36000,Active
+2782,Emil Fiktiv,Tindebrus AS,2017-01-04,,59000,Active
+2783,Filip Kladd,Fjordbris AS,2020-06-07,,42500,Active
+2784,Jonas Mønster,Lyngheia Kantine AS,2023-09-02,,52000,Active
+2785,Filip Kladd,Solsiden Drift AS,2023-09-25,,51500,Active
+2786,Noah Skisse,Solsiden Drift AS,2022-08-12,,36000,Active
+2787,Jakob Demodal,Lyngheia Kantine AS,2022-08-12,2026-10-21,49500,Ended
+2788,Amalie Fiktiv,Nordlys Verksted AS,2026-04-10,,61000,Active
+2789,Leah Modell,Solsiden Drift AS,2020-05-06,,48500,Active
+2790,Filip Øvelse,Solsiden Drift AS,2022-10-05,,47000,Active
+2791,Filip Skisse,Tindebrus AS,2016-05-11,,55000,Active
+2792,Amalie Kladd,Nordlys Verksted AS,2026-01-04,,55000,Active
+2793,Nora Kladd,Tindebrus AS,2016-08-09,,54000,Active
+2794,Leah Utkast,Tindebrus AS,2017-11-30,,47000,Active
+2795,Sara Påfunn,Nordlys Verksted AS,2020-05-17,,53000,Active
+2796,Sofie Fiktiv,Tindebrus AS,2016-12-25,,37000,Active
+2797,Maja Demodal,Lyngheia Kantine AS,2020-07-10,,50500,Active
+2798,Amalie Demodal,Tindebrus AS,2021-02-10,,36500,Active
+2799,Lukas Mønster,Fjordbris AS,2021-01-14,,47000,Active
+2800,Filip Demodal,Lyngheia Kantine AS,2022-05-31,,41500,Active
+2801,Nora Fiktiv,Lyngheia Kantine AS,2024-03-04,,36500,Active
+2802,Lukas Prøve,Fjordbris AS,2017-05-15,,,Active
+2803,Lukas Påfunn,Tindebrus AS,2023-04-16,,60500,Active
+2804,Ingrid Demodal,Fjordbris AS,2019-12-05,,46500,Active
+2805,Emil Prøve,Solsiden Drift AS,2016-04-02,,57500,Active
+2806,Henrik Eksempel,Fjordbris AS,2023-02-20,,41500,Active
+2807,Noah Testmann,Nordlys Verksted AS,2016-12-06,,61000,Active
+2808,Jakob Testmann,Solsiden Drift AS,2016-09-15,,38000,Active
+2809,Oskar Øvelse,Tindebrus AS,2020-11-08,,43000,Active
+2810,Thea Øvelse,Tindebrus AS,2025-07-20,,54000,Active
+2811,Noah Eksempel,Solsiden Drift AS,2021-06-28,,54000,Active
+2812,Thea Påfunn,Solsiden Drift AS,2016-01-26,,58500,Active
+2813,Noah Kladd,Lyngheia Kantine AS,2025-10-10,,42000,Active
+2814,Henrik Øvelse,Tindebrus AS,2022-01-04,,45500,Active
+2815,Sara Eksempel,Fjordbris AS,2022-05-22,,,Active
+2816,Nora Demodal,Tindebrus AS,2025-10-07,,50000,Active
+2817,Lukas Fiktiv,Tindebrus AS,2016-07-29,,50000,Active
+2818,Leah Fiktiv,Tindebrus AS,2019-08-13,,46500,Active
+2819,Filip Skisse,Nordlys Verksted AS,2025-06-24,,57500,Active
+2820,Leah Modell,Fjordbris AS,2017-07-10,,37500,Active
+2821,Ella Øvelse,Nordlys Verksted AS,2022-02-04,,40000,Active
+2822,Sofie Modell,Nordlys Verksted AS,2024-05-05,,47500,Active
+2823,Sara Mønster,Lyngheia Kantine AS,2016-01-13,,43000,Active
+2824,Jonas Eksempel,Tindebrus AS,2016-07-22,,44000,Active
+2825,Ingrid Mønster,Lyngheia Kantine AS,2018-11-11,,51500,Active
+2826,Emil Eksempel,Solsiden Drift AS,2022-09-22,,50500,Active
+2827,Emil Modell,Nordlys Verksted AS,2018-01-05,,58000,Active
+2828,Noah Modell,Solsiden Drift AS,2021-12-05,,38000,Active
+2829,Noah Modell,Tindebrus AS,2018-06-12,,42000,Active
+2830,Leah Øvelse,Fjordbris AS,2019-12-07,,52000,Active
+2831,Lukas Demodal,Tindebrus AS,2018-08-28,,61000,Active
+2832,Maja Mønster,Solsiden Drift AS,2023-12-25,,39500,Active
+2833,Noah Øvelse,Fjordbris AS,2016-06-27,,54500,Active
+2834,Emil Eksempel,Tindebrus AS,2020-08-13,,59000,Active
+2835,Filip Mønster,Solsiden Drift AS,2020-08-04,,37500,Active
+2836,Leah Påfunn,Nordlys Verksted AS,2026-01-17,,44500,Active
+2837,Filip Eksempel,Solsiden Drift AS,2023-05-23,,,Active
+2838,Henrik Øvelse,Tindebrus AS,2025-01-22,,45500,Active
+2839,Lukas Skisse,Lyngheia Kantine AS,2016-06-23,,40500,Active
+2840,Sofie Påfunn,Tindebrus AS,2020-11-23,2026-10-16,61500,Ended
+2841,Sara Modell,Solsiden Drift AS,2025-07-09,,49500,Active
+2842,Ingrid Fiktiv,Lyngheia Kantine AS,2026-05-17,,49500,Active
+2843,Sara Demodal,Nordlys Verksted AS,2016-10-31,,55500,Active
+2844,Noah Utkast,Fjordbris AS,2019-09-03,,57000,Active
+2845,Jakob Skisse,Lyngheia Kantine AS,2019-03-16,,59000,Active
+2846,Jakob Testmann,Tindebrus AS,2019-12-01,2026-11-13,50500,Ended
+2847,Jakob Øvelse,Lyngheia Kantine AS,2022-02-16,,38500,Active
+2848,Noah Øvelse,Lyngheia Kantine AS,2025-04-02,,44500,Active
+2849,Leah Demodal,Lyngheia Kantine AS,2024-01-07,,44500,Active
+2850,Sara Eksempel,Fjordbris AS,2016-07-20,,37000,Active
+2851,Jakob Prøve,Nordlys Verksted AS,2016-05-14,,59500,Active
+2852,Sofie Kladd,Tindebrus AS,2020-09-22,,54500,Active
+2853,Nora Modell,Lyngheia Kantine AS,2020-06-04,,56000,Active
+2854,Amalie Skisse,Tindebrus AS,2016-05-25,,38500,Active
+2855,Henrik Skisse,Fjordbris AS,2024-07-12,,36500,Active
+2856,Filip Fiktiv,Fjordbris AS,2020-08-25,,61000,Active
+2857,Jakob Kladd,Solsiden Drift AS,2026-04-27,,52500,Active
+2858,Emil Modell,Nordlys Verksted AS,2017-08-09,,43000,Active
+2859,Henrik Fiktiv,Solsiden Drift AS,2022-03-21,,57500,Active
+2860,Amalie Kladd,Nordlys Verksted AS,2021-04-18,,57000,Active
+2861,Leah Øvelse,Fjordbris AS,2024-05-16,,46000,Active
+2862,Lukas Modell,Solsiden Drift AS,2016-06-28,,61500,Active
+2863,Sofie Påfunn,Fjordbris AS,2021-03-01,,38000,Active
+2864,Lukas Testmann,Lyngheia Kantine AS,2021-05-08,,59000,Active
+2865,Henrik Modell,Lyngheia Kantine AS,2017-05-21,,36000,Active
+2866,Thea Påfunn,Solsiden Drift AS,2018-07-14,,45500,Active
+2867,Jonas Testmann,Solsiden Drift AS,2019-05-28,,42500,Active
+2868,Amalie Prøve,Nordlys Verksted AS,2016-01-17,,44000,Active
+2869,Filip Modell,Tindebrus AS,2016-06-21,,49000,Active
+2870,Oskar Kladd,Solsiden Drift AS,2021-09-13,,41500,Active
+2871,Ingrid Modell,Tindebrus AS,2025-07-10,,61000,Active
+2872,Sofie Kladd,Tindebrus AS,2022-08-13,,61000,Active
+2873,Ingrid Prøve,Nordlys Verksted AS,2018-10-11,,56500,Active
+2874,Sofie Øvelse,Nordlys Verksted AS,2019-11-14,,56000,Active
+2875,Ingrid Prøve,Lyngheia Kantine AS,2023-04-25,,42500,Active
+2876,Amalie Mønster,Lyngheia Kantine AS,2020-03-17,,55000,Active
+2877,Jakob Testmann,Solsiden Drift AS,2018-01-07,,55000,Active
+2878,Sofie Demodal,Fjordbris AS,2017-11-15,,38500,Active
+2879,Filip Kladd,Tindebrus AS,2016-03-21,,51500,Active
+2880,Sofie Demodal,Nordlys Verksted AS,2018-02-04,,38000,Active
+2881,Oskar Kladd,Tindebrus AS,2019-07-18,,53000,Active
+2882,Nora Øvelse,Nordlys Verksted AS,2022-01-10,,,Active
+2883,Filip Utkast,Tindebrus AS,2025-06-28,,,Active
+2884,Lukas Mønster,Lyngheia Kantine AS,2016-05-28,,60000,Active
+2885,Nora Skisse,Lyngheia Kantine AS,2022-02-25,,59500,Active
+2886,Ella Demodal,Fjordbris AS,2026-01-08,,60000,Active
+2887,Leah Skisse,Fjordbris AS,2018-07-04,,52500,Active
+2888,Henrik Demodal,Tindebrus AS,2020-11-28,,45500,Active
+2889,Ingrid Påfunn,Fjordbris AS,2018-12-17,,59500,Active
+2890,Henrik Fiktiv,Tindebrus AS,2017-03-05,,55000,Active
+2891,Emil Modell,Solsiden Drift AS,2022-12-17,,51000,Active
+2892,Maja Fiktiv,Lyngheia Kantine AS,2022-12-21,,43000,Active
+2893,Henrik Demodal,Tindebrus AS,2021-07-02,,51000,Active
+2894,Jonas Demodal,Tindebrus AS,2019-08-09,,58000,Active
+2895,Noah Eksempel,Fjordbris AS,2020-12-09,,61000,Active
+2896,Thea Modell,Lyngheia Kantine AS,2025-09-17,,56500,Active
+2897,Jonas Utkast,Solsiden Drift AS,2017-08-08,,61500,Active
+2898,Lukas Skisse,Solsiden Drift AS,2022-04-30,,46000,Active
+2899,Lukas Skisse,Tindebrus AS,2020-03-30,,46000,Active
+2900,Aksel Mønster,Tindebrus AS,2017-12-28,,44500,Active
+2901,Leah Kladd,Solsiden Drift AS,2024-04-11,,38500,Active
+2902,Henrik Skisse,Fjordbris AS,2020-05-14,,50500,Active
+2903,Sara Øvelse,Nordlys Verksted AS,2022-11-17,,45000,Active
+2904,Oskar Skisse,Tindebrus AS,2021-08-15,,47000,Active
+2905,Thea Påfunn,Solsiden Drift AS,2024-07-03,,46000,Active
+2906,Aksel Øvelse,Fjordbris AS,2016-11-13,,60500,Active
+2907,Filip Utkast,Fjordbris AS,2020-12-22,,57500,Active
+2908,Filip Påfunn,Tindebrus AS,2017-10-09,,45000,Active
+2909,Jonas Utkast,Nordlys Verksted AS,2020-07-25,,,Active
+2910,Jonas Eksempel,Fjordbris AS,2019-04-15,,44000,Active
+2911,Maja Prøve,Fjordbris AS,2018-12-09,,42500,Active
+2912,Henrik Eksempel,Lyngheia Kantine AS,2023-06-11,,58000,Active
+2913,Nora Påfunn,Nordlys Verksted AS,2019-03-02,,50000,Active
+2914,Oskar Kladd,Tindebrus AS,2025-10-12,,46500,Active
+2915,Emil Kladd,Lyngheia Kantine AS,2018-12-26,,45500,Active
+2916,Emil Prøve,Solsiden Drift AS,2017-08-02,,52000,Active
+2917,Ingrid Fiktiv,Tindebrus AS,2023-04-28,,53000,Active
+2918,Thea Demodal,Fjordbris AS,2021-10-11,,49000,Active
+2919,Aksel Øvelse,Fjordbris AS,2020-10-27,,39000,Active
+2920,Ingrid Utkast,Fjordbris AS,2020-07-20,,40500,Active
+2921,Amalie Øvelse,Tindebrus AS,2022-10-25,,,Active
+2922,Emil Øvelse,Solsiden Drift AS,2019-09-04,,48500,Active
+2923,Leah Modell,Lyngheia Kantine AS,2024-06-06,2026-11-30,45000,Ended
+2924,Sofie Skisse,Tindebrus AS,2025-04-07,,40500,Active
+2925,Filip Skisse,Nordlys Verksted AS,2018-12-20,,51500,Active
+2926,Ella Påfunn,Fjordbris AS,2024-01-14,,48000,Active
+2927,Maja Øvelse,Solsiden Drift AS,2022-04-17,,47500,Active
+2928,Nora Demodal,Tindebrus AS,2023-03-06,2026-11-13,40000,Ended
+2929,Filip Modell,Fjordbris AS,2018-11-10,,52000,Active
+2930,Maja Prøve,Fjordbris AS,2019-03-04,,60500,Active
+2931,Amalie Prøve,Lyngheia Kantine AS,2020-07-25,,45000,Active
+2932,Lukas Fiktiv,Nordlys Verksted AS,2022-02-22,,45500,Active
+2933,Noah Skisse,Lyngheia Kantine AS,2026-03-13,,39500,Active
+2934,Amalie Demodal,Nordlys Verksted AS,2024-10-12,,54000,Active
+2935,Noah Mønster,Solsiden Drift AS,2022-10-07,,37500,Active
+2936,Lukas Mønster,Tindebrus AS,2023-08-12,,47500,Active
+2937,Jakob Prøve,Tindebrus AS,2020-06-04,,37500,Active
+2938,Aksel Øvelse,Solsiden Drift AS,2019-04-26,,49000,Active
+2939,Henrik Skisse,Solsiden Drift AS,2019-07-06,,,Active
+2940,Amalie Utkast,Fjordbris AS,2024-12-11,2026-10-31,46000,Ended
+2941,Emil Mønster,Solsiden Drift AS,2016-06-03,,61500,Active
+2942,Sofie Mønster,Nordlys Verksted AS,2023-02-11,,40000,Active
+2943,Amalie Testmann,Fjordbris AS,2022-08-30,,47000,Active
+2944,Emil Utkast,Fjordbris AS,2023-12-30,,56000,Active
+2945,Sofie Modell,Solsiden Drift AS,2016-09-22,,54500,Active
+2946,Ingrid Eksempel,Solsiden Drift AS,2023-05-18,,59000,Active
+2947,Noah Kladd,Solsiden Drift AS,2017-05-12,,57500,Active
+2948,Jakob Øvelse,Nordlys Verksted AS,2018-10-25,,54000,Active
+2949,Sara Utkast,Nordlys Verksted AS,2021-06-18,,53000,Active
+2950,Sofie Utkast,Tindebrus AS,2026-05-23,,53000,Active
+2951,Leah Demodal,Nordlys Verksted AS,2023-08-06,,61500,Active
+2952,Jonas Modell,Fjordbris AS,2016-08-27,2026-10-31,49500,Ended
+2953,Noah Eksempel,Lyngheia Kantine AS,2021-12-06,,52500,Active
+2954,Thea Mønster,Fjordbris AS,2016-10-31,,58500,Active
+2955,Sara Påfunn,Nordlys Verksted AS,2023-12-30,,47000,Active
+2956,Ella Modell,Tindebrus AS,2016-11-19,,55000,Active
+2957,Oskar Eksempel,Lyngheia Kantine AS,2025-09-20,,60500,Active
+2958,Jakob Utkast,Solsiden Drift AS,2024-11-17,,48500,Active
+2959,Filip Demodal,Nordlys Verksted AS,2019-02-14,,49000,Active
+2960,Leah Modell,Solsiden Drift AS,2017-02-11,,56000,Active
+2961,Thea Demodal,Lyngheia Kantine AS,2020-12-04,,47500,Active
+2962,Ingrid Kladd,Nordlys Verksted AS,2021-09-19,,39500,Active
+2963,Henrik Øvelse,Solsiden Drift AS,2016-05-13,,47500,Active
+2964,Aksel Demodal,Tindebrus AS,2020-10-14,,36500,Active
+2965,Jakob Skisse,Nordlys Verksted AS,2024-01-09,,44000,Active
+2966,Amalie Påfunn,Fjordbris AS,2024-11-05,,38000,Active
+2967,Oskar Øvelse,Lyngheia Kantine AS,2017-03-24,,58500,Active
+2968,Lukas Utkast,Solsiden Drift AS,2024-01-25,,56500,Active
+2969,Nora Utkast,Tindebrus AS,2019-01-13,2026-10-31,51500,Ended
+2970,Aksel Testmann,Lyngheia Kantine AS,2018-07-17,,56000,Active
+2971,Filip Demodal,Tindebrus AS,2018-06-08,,57500,Active
+2972,Amalie Kladd,Fjordbris AS,2019-06-24,2026-11-30,50000,Ended
+2973,Aksel Eksempel,Nordlys Verksted AS,2026-05-25,,55000,Active
+2974,Lukas Prøve,Fjordbris AS,2019-08-01,,56500,Active
+2975,Aksel Demodal,Fjordbris AS,2016-02-07,,59000,Active
+2976,Maja Testmann,Solsiden Drift AS,2023-07-29,,54000,Active
+2977,Lukas Eksempel,Lyngheia Kantine AS,2024-05-05,,49500,Active
+2978,Jonas Testmann,Fjordbris AS,2019-02-13,,56000,Active
+2979,Henrik Skisse,Fjordbris AS,2017-06-25,,,Active
+2980,Ella Testmann,Tindebrus AS,2018-02-04,,38500,Active
+2981,Jakob Eksempel,Lyngheia Kantine AS,2022-11-26,,51000,Active
+2982,Lukas Demodal,Tindebrus AS,2025-03-31,,58500,Active
+2983,Jakob Øvelse,Lyngheia Kantine AS,2022-06-26,,50500,Active
+2984,Henrik Eksempel,Tindebrus AS,2020-09-30,,48500,Active
+2985,Sofie Testmann,Tindebrus AS,2024-02-22,,49000,Active
+2986,Sara Fiktiv,Solsiden Drift AS,2021-10-26,,,Active
+2987,Jonas Demodal,Nordlys Verksted AS,2021-12-27,,57500,Active
+2988,Thea Demodal,Lyngheia Kantine AS,2021-11-22,,42000,Active
+2989,Jonas Skisse,Solsiden Drift AS,2023-11-18,,61500,Active
+2990,Jonas Prøve,Tindebrus AS,2019-03-01,,53500,Active
+2991,Nora Mønster,Lyngheia Kantine AS,2023-05-19,,58500,Active
+2992,Leah Testmann,Tindebrus AS,2020-06-17,,40000,Active
+2993,Nora Skisse,Solsiden Drift AS,2020-04-18,,58000,Active
+2994,Ingrid Øvelse,Lyngheia Kantine AS,2020-05-28,,51000,Active
+2995,Sofie Eksempel,Nordlys Verksted AS,2024-04-20,,59500,Active
+2996,Ingrid Utkast,Solsiden Drift AS,2021-04-12,,38000,Active
+2997,Sara Utkast,Lyngheia Kantine AS,2022-12-17,,46000,Active
+2998,Sofie Testmann,Tindebrus AS,2016-03-06,,45000,Active
+2999,Lukas Fiktiv,Solsiden Drift AS,2024-02-25,,,Active
+3000,Amalie Testmann,Tindebrus AS,2025-12-03,,44500,Active

@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import sys
 import threading
 import time
 from html import escape
@@ -10,6 +11,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "employees.csv"
+THOUSAND = DATA.with_name("employees-1000.csv")  # made by scripts/make_big_list.py
 
 NO_SALARY = '<p id="no-salary">No salary is registered</p>'
 FIELDS = {"end_date": "End date", "contract_status": "Contract status"}
@@ -53,6 +55,14 @@ SALARY = """<p id="salary">Monthly salary: {monthly_salary}</p>
 <script>document.getElementById('save').onclick = () => document.getElementById('confirm').hidden = false;</script>"""
 
 
+def read_employees():
+    employees = {}
+    for path in (DATA, THOUSAND):
+        with path.open(encoding="utf-8", newline="") as file:
+            employees |= {row["employee_no"]: row for row in csv.DictReader(file)}
+    return employees
+
+
 class DemoSite(ThreadingHTTPServer):
     """Holds the employees in memory. Restarting the site resets everything."""
 
@@ -60,8 +70,7 @@ class DemoSite(ThreadingHTTPServer):
 
     def __init__(self, port=0, delay=0.2, lose_reply_for=()):
         super().__init__(("127.0.0.1", port), Handler)
-        with DATA.open(encoding="utf-8", newline="") as file:
-            self.employees = {row["employee_no"]: row for row in csv.DictReader(file)}
+        self.employees = read_employees()
         self.delay = delay
         # For these employees the first save goes through, but the site answers with an error.
         self.lose_reply_for = set(lose_reply_for)
@@ -70,6 +79,10 @@ class DemoSite(ThreadingHTTPServer):
     @property
     def url(self):
         return f"http://127.0.0.1:{self.server_port}"
+
+    def handle_error(self, request, client_address):
+        if not isinstance(sys.exception(), ConnectionError):  # a browser that closes is not a problem
+            super().handle_error(request, client_address)
 
     def start(self):
         threading.Thread(target=self.serve_forever, daemon=True).start()

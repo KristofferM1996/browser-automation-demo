@@ -29,7 +29,7 @@ class HrSite:
     def __init__(self, driver, url, timeout=10):
         self.driver = driver
         self.url = url
-        self.wait = WebDriverWait(driver, timeout)
+        self.wait = WebDriverWait(driver, timeout, poll_frequency=0.05)  # the default looks only twice a second
 
     def find(self, employee_no):
         """Searches for the employee and opens the page. Returns None if the site has no such employee."""

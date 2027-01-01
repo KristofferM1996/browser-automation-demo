@@ -20,6 +20,7 @@ if sys.platform == "emscripten":  # Python in a web page. The rules only need Se
 
 from selenium.common.exceptions import WebDriverException  # noqa: E402
 
+from demo_site.server import read_employees  # noqa: E402
 from leavers.process import process_all  # noqa: E402
 from leavers.validate import COLUMNS, read_list  # noqa: E402
 
@@ -33,8 +34,7 @@ class Employee(types.SimpleNamespace):
 
 class SiteInMemory:
     def __init__(self, trouble=""):
-        with (DATA / "employees.csv").open(encoding="utf-8", newline="") as file:
-            self.employees = {row["employee_no"]: row for row in csv.DictReader(file)}
+        self.employees = read_employees()
         self.trouble = trouble
         self.opened = None
         self.seen = []

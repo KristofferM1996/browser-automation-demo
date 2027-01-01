@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Offboarding Bot: try to fool it</title>
-<meta name="description" content="A bot registers people who have left their jobs. Change the list, and see what it refuses to save.">
-<meta property="og:title" content="Offboarding Bot: try to fool it">
-<meta property="og:description" content="A bot registers people who have left their jobs. Change the list, and see what it refuses to save.">
+<title>Offboarding Bot: 1,000 people in two and a half minutes</title>
+<meta name="description" content="See a bot register 1,000 people who have left their jobs, next to the same work by hand. Then try to fool it.">
+<meta property="og:title" content="Offboarding Bot: 1,000 people in two and a half minutes">
+<meta property="og:description" content="See a bot register 1,000 people who have left their jobs, next to the same work by hand. Then try to fool it.">
 <meta property="og:image" content="https://kristofferm1996.github.io/offboarding-bot/preview.png">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
@@ -14,12 +14,37 @@
 <body>
 <header>
   <div>
-    <h1>Try to fool the bot.</h1>
-    <p>It gets a list of people who have left their jobs, and registers each of them in an HR website. Put mistakes in the list, and see what it refuses to save.</p>
+    <h1>1,000 people in two and a half minutes.</h1>
+    <p>The bot gets a list of people who have left their jobs. It looks up each of them in an HR website, saves the end date and the status, and opens the person again to check.</p>
   </div>
   <a href="https://github.com/KristofferM1996/offboarding-bot">See the code on GitHub</a>
 </header>
+<section id="race" aria-labelledby="race-title">
+  <div class="race-top">
+    <p id="clock" aria-hidden="true">0:00</p>
+    <div>
+      <h2 id="race-title">The same list, and the same clock</h2>
+      <p id="race-text">This is a recording of a real run in Chrome.</p>
+    </div>
+    <button id="again" disabled>Play</button>
+  </div>
+  <div class="grids">
+    <div><h3>The bot <span id="bot-count">0 of 1,000</span></h3><canvas id="bot" role="img" aria-label="1,000 people, filled in as the bot finishes them"></canvas></div>
+    <div><h3>By hand <span id="hand-count">0 of 1,000</span></h3><canvas id="hand" role="img" aria-label="1,000 people, filled in as a person finishes them"></canvas></div>
+  </div>
+  <p id="key"><i class="k1"></i>registered <i class="k2"></i>already done <i class="k3"></i>left for a person to check</p>
+  <div class="bars" id="bars"></div>
+  <div class="settings">
+    <fieldset>
+      <legend>The bot uses</legend>
+      <label><input type="radio" name="browsers" value="1"><span>1 browser</span></label>
+      <label><input type="radio" name="browsers" value="8" checked><span>8 browsers</span></label>
+    </fieldset>
+    <label for="pace">By hand, one person takes <output id="pace-text">30 seconds</output><input id="pace" type="range" min="10" max="120" step="5" value="30"></label>
+  </div>
+</section>
 <main>
+  <div id="fool"><h2>It is fast, but does it save mistakes?</h2><p>Put some in this short list, and try to fool it.</p></div>
   <section id="controls">
     <h2>Make a mistake</h2>
     <div id="tricks"></div>
@@ -48,8 +73,10 @@
 </main>
 <footer>
   <p><strong>The bot's rules are the real Python code, running in your browser.</strong> The program itself uses Selenium to control Chrome, which a web page cannot do. Here you see each step it asked for, slowed down or sped up. A test compares the answers with a run in a real browser.</p>
+  <p><strong>The run with 1,000 people was measured, not calculated.</strong> <span id="measured"></span> A slower website makes the bot slower. 30 seconds by hand is my own estimate, from doing this kind of work.</p>
   <p>The website, the companies and the people are made up. <a href="https://github.com/KristofferM1996/offboarding-bot#readme">See a real run, and how it works</a></p>
 </footer>
+<script type="module" src="race.js"></script>
 <script type="module" src="app.js"></script>
 </body>
 </html>

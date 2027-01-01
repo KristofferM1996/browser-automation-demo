@@ -1,6 +1,8 @@
 """Decides what to do with each person on the list."""
 
 import logging
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 
 from selenium.common.exceptions import WebDriverException
@@ -86,19 +88,48 @@ def process_with_retry(site, leaver, dry_run=False):
     return FAILED, f"browser error in all {ATTEMPTS} attempts"
 
 
-def process_all(site, leavers, dry_run=False):
+def process_all(sites, leavers, dry_run=False, on_result=None):
+    """`sites` is one browser, or a list of browsers that share the work.
+
+    Two browsers can never work on the same person, because nobody who is listed twice is used.
+    """
+    sites = sites if isinstance(sites, list) else [sites]
     problems = find_problems(leavers)
-    results = []
+    rows = iter(enumerate(leavers))
+    results = [None] * len(leavers)
     failures = 0
-    for leaver in leavers:
-        if leaver.line in problems:
-            status, detail = REVIEW, problems[leaver.line]
-        elif failures >= MAX_FAILURES_IN_A_ROW:
-            status, detail = NOT_TRIED, f"stopped after {MAX_FAILURES_IN_A_ROW} failures in a row"
-        else:
-            status, detail = process_with_retry(site, leaver, dry_run)
-            failures = failures + 1 if status == FAILED else 0
-        # The log and the report use employee numbers, never names.
-        log.info("Line %s, employee %s: %s%s", leaver.line, leaver.employee_no, status, f", {detail}" if detail else "")
-        results.append(Result(leaver.line, leaver.employee_no, leaver.end_date, status, detail))
+    lock = threading.Lock()
+
+    def work(site):
+        nonlocal failures
+        while True:
+            with lock:
+                place, leaver = next(rows, (None, None))
+                stopped = failures >= MAX_FAILURES_IN_A_ROW
+            if leaver is None:
+                return
+            tried = False
+            if leaver.line in problems:
+                status, detail = REVIEW, problems[leaver.line]
+            elif stopped:
+                status, detail = NOT_TRIED, f"stopped after {MAX_FAILURES_IN_A_ROW} failures in a row"
+            else:
+                status, detail = process_with_retry(site, leaver, dry_run)
+                tried = True
+            result = Result(leaver.line, leaver.employee_no, leaver.end_date, status, detail)
+            with lock:
+                if tried:
+                    failures = failures + 1 if status == FAILED else 0
+                results[place] = result
+                # The log and the report use employee numbers, never names.
+                reason = f", {detail}" if detail else ""
+                log.info("Line %s, employee %s: %s%s", leaver.line, leaver.employee_no, status, reason)
+                if on_result:
+                    on_result(result)
+
+    if len(sites) == 1:
+        work(sites[0])
+    else:
+        with ThreadPoolExecutor(len(sites)) as pool:
+            list(pool.map(work, sites))  # also passes on an unexpected error
     return results

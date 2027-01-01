@@ -2,9 +2,15 @@
 
 [![Tests](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml)
 
-## [Try to fool the bot in your browser](https://kristofferm1996.github.io/offboarding-bot/)
+## [Watch it register 1,000 people, then try to fool it](https://kristofferm1996.github.io/offboarding-bot/)
 
-Put mistakes in the list, and see what it refuses to save. The rules are the real Python code, running in the browser.
+| 1,000 people | Time |
+|---|---|
+| By hand, 30 seconds each | 8 hours 20 minutes |
+| The bot with one browser | 18 minutes 34 seconds |
+| **The bot with eight browsers** | **2 minutes 30 seconds** |
+
+The two runs with the bot were measured in real Chrome, and every registered person was checked in the website afterwards. 30 seconds by hand is my own estimate, from doing this kind of work.
 
 A Python program that registers people who have left their jobs, in an HR website without an API. It sets the end date and the contract status. It uses Selenium, checks every row before saving, and reads the result back afterwards.
 
@@ -53,6 +59,12 @@ python -m leavers data/leavers.csv --dry-run
 python -m leavers data/leavers.csv
 ```
 
+To run the 1,000 people yourself, with eight browsers that share the list:
+
+```
+python -m leavers data/leavers-1000.csv --browsers 8
+```
+
 The program starts the demo website itself. `--dry-run` checks everything without saving. Add `--show` to watch the browser, or `--browser edge` to use Edge.
 
 The example list has 12 rows. Ten are registered, one was done before, and one is left for a person because the system already has another end date:
@@ -85,6 +97,10 @@ python -m leavers data/leavers-with-mistakes.csv
 
 **A failed save is never simply repeated.** The website may store a change and still answer with an error. The program therefore looks the person up again before a second attempt, and only saves what is missing. This also completes a person who was left half finished. Tests cover both cases.
 
+**Several browsers share one list.** Each of them takes the next person when it is ready. Two browsers can never work on the same person, because someone who is listed twice is not used at all. The default is one browser, since more of them put more load on the website. Ask the people who run it first.
+
+**It looks more often, instead of waiting longer.** Selenium checks the page twice a second as standard. Checking 20 times a second almost halved the time, and the limit for a slow page is the same as before.
+
 **Neither row is used when a person is listed twice.** The list does not say which row is right.
 
 **The run stops after three failures in a row.** By then the website is probably down or has changed. The remaining rows are marked `not tried`.
@@ -101,12 +117,12 @@ python -m ruff check .
 python -m pytest
 ```
 
-There are 35 tests. Most check the rules without a browser. Eight run the whole flow in a real browser against the demo website, and two of them check that the web page gives the same answers. GitHub Actions runs them all.
+There are 40 tests. Most check the rules without a browser. Nine run the whole flow in a real browser against the demo website, and two of them check that the web page gives the same answers. GitHub Actions runs them all.
 
 ## Limits
 
 - The demo website has no login, and it forgets all changes when it stops.
-- It handles one person at a time.
+- The times are from my own PC and a made-up website that waits 0.2 seconds before each search result. A slower website makes the bot slower. `scripts/time_big_list.py` repeats the measurement.
 - If a website has an API, use that instead. Browser automation breaks more easily.
 
 ## Files

@@ -8,6 +8,7 @@ import pytest
 
 from demo_site import playground
 from demo_site.server import DATA, DemoSite
+from leavers.__main__ import open_browsers
 from leavers.hr_site import HrSite, open_browser
 from leavers.process import ALREADY_DONE, FAILED, READY, REGISTERED, REVIEW, process_all
 from leavers.validate import Leaver, read_list
@@ -57,6 +58,17 @@ def test_list_with_mistakes(run):
         ("1002", "contract_status", "Never started"),
         ("1007", "end_date", "2026-11-15"), ("1007", "contract_status", "Ended"),
     ]
+
+
+def test_two_browsers_share_the_list():
+    site = DemoSite(delay=0.05).start()
+    with open_browsers(2) as drivers:
+        results = process_all([HrSite(driver, site.url, timeout=5) for driver in drivers], read_list(LIST))
+    site.shutdown()
+    site.server_close()
+    assert [r.line for r in results] == list(range(2, 14))
+    assert sum(r.status == REGISTERED for r in results) == 10
+    assert len(site.saves) == len(set(site.saves))
 
 
 @pytest.mark.parametrize("path", [LIST, MISTAKES], ids=["example", "mistakes"])
