@@ -2,6 +2,8 @@
 
 [![Tests](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml)
 
+**Registers people who have left their jobs, in an HR website without an API. 1,000 people take two and a half minutes on the demo website.**
+
 ## [Watch it register 1,000 people, then try to fool it](https://kristofferm1996.github.io/offboarding-bot/)
 
 | 1,000 people | Time |
@@ -12,7 +14,7 @@
 
 The two runs with the bot were measured in real Chrome, and every registered person was checked in the website afterwards. 30 seconds by hand is my own estimate, from doing this kind of work.
 
-A Python program that registers people who have left their jobs, in an HR website without an API. It sets the end date and the contract status. It uses Selenium, checks every row before saving, and reads the result back afterwards.
+The program sets the end date and the contract status. It checks every row before saving, and reads the result back afterwards.
 
 **Everything here is made up:** the website, the companies and the people. It is based on a program I made in my own time, which was then used at work. The logic is the same, but the code is rewritten, and it contains no data, screenshots or internal names from any employer.
 
@@ -23,6 +25,8 @@ A Python program that registers people who have left their jobs, in an HR websit
 ![The report after a run: ten registered, one already done and one that needs review](docs/report.png)
 
 *The report from the example list, shown as a table.*
+
+`Python` · `Selenium` · `pytest` · `HTML and JavaScript` · `GitHub Actions`
 
 ## The problem
 
@@ -109,6 +113,17 @@ python -m leavers data/leavers-with-mistakes.csv
 
 **Logs and reports use employee numbers, not names.** The numbers can still identify people, so real logs would need the same care as the list.
 
+## Where to look
+
+| Path | Contents |
+|---|---|
+| `leavers/validate.py` | Checks on the list |
+| `leavers/process.py` | Rules for what to save, skip or stop |
+| `leavers/hr_site.py` | Selenium code for the website |
+| `demo_site/server.py` | The made-up HR website |
+| `demo_site/playground.py`, `site/` | The web page where you can change the list. Build it with `python scripts/build_demo.py --serve` |
+| `data/` | Made-up employees and leavers |
+
 ## Tests
 
 ```
@@ -124,16 +139,5 @@ There are 40 tests. Most check the rules without a browser. Nine run the whole f
 - The demo website has no login, and it forgets all changes when it stops.
 - The times are from my own PC and a made-up website that waits 0.2 seconds before each search result. A slower website makes the bot slower. `scripts/time_big_list.py` repeats the measurement.
 - If a website has an API, use that instead. Browser automation breaks more easily.
-
-## Files
-
-| Path | Contents |
-|---|---|
-| `leavers/validate.py` | Checks on the list |
-| `leavers/process.py` | Rules for what to save, skip or stop |
-| `leavers/hr_site.py` | Selenium code for the website |
-| `demo_site/server.py` | The made-up HR website |
-| `demo_site/playground.py`, `site/` | The web page where you can change the list. Build it with `python scripts/build_demo.py --serve` |
-| `data/` | Made-up employees and leavers |
 
 The code was written with AI coding agents.
