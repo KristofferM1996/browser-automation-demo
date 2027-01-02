@@ -46,7 +46,7 @@ function result(n, r) {
   if (detail && detail !== 'Ended') box.append(make('p', detail[0].toUpperCase() + detail.slice(1), 'reason'));
 }
 for (const name of Object.keys(TRICKS)) {
-  const button = make('button', name); button.type = 'button';
+  const button = make('button', name); button.type = 'button'; button.disabled = true; // until the list is ready
   button.onclick = () => { const t = TRICKS[name], on = rows[t.line][t.field] === t.value; rows[t.line][t.field] = on ? original[t.line][t.field] : t.value; clearResults(); drawList(); };
   $('tricks').append(button);
 }
@@ -64,7 +64,7 @@ function search(text = '', message) {
 function form(e, use, value, message) {
   const list = make('dl');
   const line = (name, field, text) => { const dd = make('dd', value && use === field ? value : text, use === field ? 'use' : ''); list.append(make('dt', name), dd); };
-  line('Name', 'name', e.name); line('Company', 'company', e.company); line('Start date', 'start', e.start_date);
+  line('Name', 'name', e.name); line('Company', 'company', e.company); line('Start date', 'start', e.start_date || 'Not set');
   line('Salary', 'salary', e.monthly_salary ? 'Registered' : 'No salary is registered');
   if (e.monthly_salary) line('End date', 'end_date', e.end_date || 'Not set');
   line('Status', 'contract_status', e.contract_status);
@@ -73,8 +73,9 @@ function form(e, use, value, message) {
 async function type(no) { for (let i = 1; i <= no.length; i++) { search(no.slice(0, i)); await wait(70); } }
 
 async function play(steps, slow) {
-  const quick = slow ? .85 : .11; let e, finds = 0, saved = false, lost = false;
+  const quick = slow ? .85 : .11; let e, finds = 0, saved = false, lost = '';
   for (const s of steps) {
+    if (s.do === 'restart') { say('The bot was cut off here. It starts again, and skips everyone who is finished.'); await wait(2200); continue; }
     if (s.do === 'find') {
       finds++;
       if (!s.answered) { search(s.no, 'The website does not answer.'); say(finds > 1 ? 'Tried again. Still no answer.' : 'No answer. It tries once more.'); await wait(700); continue; }
@@ -83,7 +84,7 @@ async function play(steps, slow) {
       await wait(350 * quick);
       if (!s.employee) { search(s.no, 'No employee found.'); await wait(700 * quick); continue; }
       e = { ...s.employee }; form(e); await wait(500 * quick);
-      if (lost) { form(e, 'contract_status'); say('It was saved. Nothing is sent twice.'); await wait(1700); lost = false; }
+      if (lost) { form(e, lost); say('It was saved. Nothing is sent twice.'); await wait(1700); lost = ''; }
       else if (saved) { form(e, 'contract_status', '', ['Everything is stored.', 'saved']); await wait(750 * quick); }
       else if (slow) { form(e, 'salary'); say(e.monthly_salary ? 'There is a salary, so this person has worked here.' : 'No salary, so this person never started. No end date.'); await wait(1100); }
     } else {
@@ -91,7 +92,8 @@ async function play(steps, slow) {
       form(e, s.do, s.value); say(date ? 'Fills in the end date, and saves.' : `Sets the status to "${s.value}", and saves.`); await wait(750 * quick);
       e[s.do] = s.value; saved = true;
       if (s.answered) { form(e, s.do, s.value, [date ? 'End date saved' : 'Status saved', 'saved']); await wait(450 * quick); }
-      else { lost = true; form(e, s.do, s.value, ['Internal error', 'lost']); say('The website answers with an error. Was it saved or not?'); await wait(1700); }
+      else if (steps.some(other => other.do === 'restart')) { lost = s.do; form(e, s.do, s.value, ['The bot was cut off.', 'lost']); await wait(700); }
+      else { lost = s.do; form(e, s.do, s.value, ['Internal error', 'lost']); say('The website answers with an error. Was it saved or not?'); await wait(1700); }
     }
   }
 }
@@ -102,12 +104,19 @@ function explain(results, trouble, steps) {
   const changed = results.map((r, n) => [r, n]).filter(([, n]) => isChanged(n));
   const through = changed.filter(([r]) => r.status === 'registered').map(([r]) => r.employee_no);
   const stopped = changed.filter(([r]) => r.status === 'needs review').length;
-  const numbers = `${count('registered')}\u00a0registered, ${count('already done')}\u00a0already done, ${count('needs review')}\u00a0for a person.`;
+  const failed = count('failed'), review = count('needs review');
+  const numbers = `${count('registered')}\u00a0registered, ${count('already done')}\u00a0already done, ${review}\u00a0for a person${failed ? `, ${failed}\u00a0failed` : ''}.`;
+  const because = text => results.some(r => r.detail.includes(text));
   if (count('not tried')) return ['It stopped instead of going on.', `After three failures in a row, the website is probably down. ${plural(count('not tried'), 'row was', 'rows were')} not tried, and can be run again later.`];
+  if (failed) return ['The website went down at the end.', `${plural(failed, 'row')} failed, and can be run again later. ${numbers}`];
+  if (steps.some(s => s.do === 'restart')) return ['It was cut off halfway, and nobody was forgotten.', `The bot skipped the people who were finished. It looked up the one it was working on, and saved only what was missing. ${numbers}`];
+  if (trouble === 'wrong' && because('different employee')) return ['The website opened the wrong person, and nothing was saved.', `The bot compares the number and the name before it saves. ${numbers}`];
+  if (trouble === 'no-start' && because('start date in the system')) return ['A start date was missing, and nothing was saved.', `Without it, the bot cannot know if the end date is possible. ${numbers}`];
   if (trouble === 'lost' && steps.some(s => !s.answered)) return ['An answer got lost, and nothing was saved twice.', `The bot looked the person up before trying again, and saw that the change was there. ${numbers}`];
-  if (through.length) return [`You got ${through.join(' and ')} through.`, `What you wrote is possible, and it fits what the HR website says. Only a person could know that it is wrong. ${numbers}`];
+  if (through.length) return [`You got ${through.join(', ').replace(/, (?=[^,]*$)/, ' and ')} through.`, `What you wrote is possible, and it fits what the HR website says. Only a person could know that it is wrong. ${numbers}`];
   if (stopped) return [stopped === 1 ? 'It did not fall for it.' : `It stopped all ${stopped}.`, `The reason is in the list. It never guesses what you meant, and leaves the row to a person. ${numbers}`];
-  return ['12 people, and one question for a person.', `${numbers} One already had another end date, and the bot does not choose between them.`];
+  if (!review) return ['Nothing was left for a person.', `Every row fits what the HR website says. ${numbers}`];
+  return [`${results.length} people, and one question for a person.`, `${numbers} One already had another end date, and the bot does not choose between them.`];
 }
 $('run').onclick = async () => {
   if (running) { skip = true; for (const end of [...waiting]) end(); return; }
@@ -117,7 +126,7 @@ $('run').onclick = async () => {
   if (innerWidth <= 900) $('browser').scrollIntoView({ behavior: still ? 'auto' : 'smooth' });
   let shown = 0;
   for (const [n, r] of results.entries()) {
-    const mine = r.status === 'not tried' ? [] : steps.filter(s => s.no === r.employee_no);
+    const mine = r.status === 'not tried' ? [] : steps.filter(s => s.no === rows[n].employee_no.trim());
     boxes[n].classList.add('active');
     const unusual = mine.some(s => !s.answered);
     if (!mine.length) { say(r.status === 'not tried' ? 'Stopped after three failures in a row.' : `Row ${n + 1} is stopped before the website is opened.`); await wait(r.status === 'not tried' ? 120 : 800); }
@@ -137,9 +146,10 @@ function failed() { $('run').textContent = 'Python could not start'; say('Reload
 const slow = setTimeout(failed, 30000); // a slow connection can still finish after this
 try {
   const program = fetch('program.zip').then(answer => { if (!answer.ok) throw new Error(answer.status); return answer.arrayBuffer(); });
-  const engine = await loadPyodide({ indexURL: new URL('pyodide/', import.meta.url).href });
-  engine.unpackArchive(await program, 'zip', { extractDir: '/app' });
+  const [archive, engine] = await Promise.all([program, loadPyodide({ indexURL: new URL('pyodide/', import.meta.url).href })]);
+  engine.unpackArchive(archive, 'zip', { extractDir: '/app' });
   python = engine.runPython("import sys; sys.path.insert(0, '/app')\nfrom demo_site import playground\nplayground");
   original = JSON.parse(python.example_list()); rows = structuredClone(original); drawList();
   clearTimeout(slow); say('The bot is ready.'); $('run').textContent = 'Run the bot'; $('run').disabled = false;
+  for (const button of $('tricks').children) button.disabled = false;
 } catch (error) { console.error(error); clearTimeout(slow); failed(); }

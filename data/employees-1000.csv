@@ -27,7 +27,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2026,Emil Utkast,Fjordbris AS,2024-05-23,,57500,Active
 2027,Jakob Fiktiv,Nordlys Verksted AS,2024-01-22,,36500,Active
 2028,Lukas Demodal,Nordlys Verksted AS,2019-09-16,,46500,Active
-2029,Filip Kladd,Tindebrus AS,2024-10-25,,,Active
+2029,Filip Kladd,Tindebrus AS,2026-09-27,,,Active
 2030,Jakob Utkast,Tindebrus AS,2017-09-11,,40500,Active
 2031,Sofie Øvelse,Tindebrus AS,2018-03-17,,43500,Active
 2032,Thea Mønster,Lyngheia Kantine AS,2020-07-08,,49500,Active
@@ -73,10 +73,10 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2072,Lukas Eksempel,Lyngheia Kantine AS,2016-06-11,,53000,Active
 2073,Sara Demodal,Lyngheia Kantine AS,2016-07-09,2026-10-16,41000,Ended
 2074,Jonas Utkast,Tindebrus AS,2018-07-07,,47000,Active
-2075,Filip Mønster,Solsiden Drift AS,2022-03-10,,,Active
+2075,Filip Mønster,Solsiden Drift AS,2026-10-11,,,Active
 2076,Leah Eksempel,Lyngheia Kantine AS,2020-05-21,,45000,Active
 2077,Oskar Utkast,Nordlys Verksted AS,2018-03-27,,37500,Active
-2078,Maja Modell,Lyngheia Kantine AS,2017-01-21,,,Active
+2078,Maja Modell,Lyngheia Kantine AS,2026-10-08,,,Active
 2079,Henrik Øvelse,Lyngheia Kantine AS,2018-02-27,,58000,Active
 2080,Oskar Prøve,Fjordbris AS,2022-05-25,,43000,Active
 2081,Leah Fiktiv,Solsiden Drift AS,2023-08-30,,40000,Active
@@ -85,7 +85,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2084,Jakob Eksempel,Fjordbris AS,2017-01-22,,53500,Active
 2085,Jonas Testmann,Nordlys Verksted AS,2019-06-28,,38500,Active
 2086,Jonas Eksempel,Nordlys Verksted AS,2022-12-17,,41500,Active
-2087,Henrik Fiktiv,Fjordbris AS,2022-03-15,,,Active
+2087,Henrik Fiktiv,Fjordbris AS,2026-10-14,,,Active
 2088,Ella Utkast,Tindebrus AS,2019-11-12,,44500,Active
 2089,Emil Øvelse,Solsiden Drift AS,2017-08-24,,60000,Active
 2090,Sofie Prøve,Fjordbris AS,2021-12-03,,43000,Active
@@ -124,26 +124,26 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2123,Nora Utkast,Nordlys Verksted AS,2016-12-21,,56500,Active
 2124,Ingrid Testmann,Tindebrus AS,2026-01-05,2026-11-13,59000,Ended
 2125,Ella Testmann,Solsiden Drift AS,2023-12-04,,55000,Active
-2126,Filip Skisse,Fjordbris AS,2024-04-12,,,Active
+2126,Filip Skisse,Fjordbris AS,2026-10-18,,,Active
 2127,Filip Utkast,Tindebrus AS,2025-09-11,,45000,Active
 2128,Lukas Kladd,Fjordbris AS,2020-12-15,,54500,Active
 2129,Filip Demodal,Nordlys Verksted AS,2018-06-22,,39500,Active
 2130,Noah Skisse,Fjordbris AS,2025-12-11,,58500,Active
 2131,Jakob Kladd,Fjordbris AS,2016-11-10,,44000,Active
 2132,Amalie Prøve,Fjordbris AS,2022-08-24,,43000,Active
-2133,Jakob Demodal,Solsiden Drift AS,2022-05-13,,,Active
+2133,Jakob Demodal,Solsiden Drift AS,2026-10-18,,,Active
 2134,Jakob Påfunn,Tindebrus AS,2016-04-21,,56500,Active
 2135,Jakob Prøve,Solsiden Drift AS,2023-09-13,,52000,Active
 2136,Henrik Påfunn,Fjordbris AS,2016-06-21,,61500,Active
 2137,Filip Skisse,Lyngheia Kantine AS,2021-03-29,,39500,Active
-2138,Jonas Påfunn,Lyngheia Kantine AS,2020-03-07,,,Active
+2138,Jonas Påfunn,Lyngheia Kantine AS,2026-10-23,,,Active
 2139,Oskar Prøve,Nordlys Verksted AS,2018-03-04,,37000,Active
 2140,Sofie Testmann,Lyngheia Kantine AS,2023-07-28,,38000,Active
 2141,Thea Modell,Fjordbris AS,2025-06-20,,60000,Active
 2142,Lukas Øvelse,Nordlys Verksted AS,2025-10-04,,37000,Active
 2143,Noah Kladd,Solsiden Drift AS,2023-10-04,,47000,Active
 2144,Maja Mønster,Fjordbris AS,2016-10-05,,61000,Active
-2145,Leah Prøve,Fjordbris AS,2025-10-12,,,Active
+2145,Leah Prøve,Fjordbris AS,2026-10-16,,,Active
 2146,Noah Prøve,Tindebrus AS,2023-08-06,2026-11-30,48000,Ended
 2147,Noah Påfunn,Nordlys Verksted AS,2019-10-01,,47500,Active
 2148,Noah Modell,Tindebrus AS,2017-10-13,,44000,Active
@@ -151,17 +151,17 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2150,Ingrid Øvelse,Nordlys Verksted AS,2019-03-08,,50000,Active
 2151,Sofie Øvelse,Tindebrus AS,2022-06-12,,46000,Active
 2152,Oskar Demodal,Nordlys Verksted AS,2024-06-28,,54500,Active
-2153,Ingrid Modell,Tindebrus AS,2017-12-02,,,Active
+2153,Ingrid Modell,Tindebrus AS,2026-10-08,,,Active
 2154,Amalie Demodal,Lyngheia Kantine AS,2016-08-04,,46000,Active
 2155,Ingrid Demodal,Tindebrus AS,2023-05-09,,39000,Active
 2156,Sofie Fiktiv,Lyngheia Kantine AS,2025-08-03,,54000,Active
-2157,Noah Utkast,Fjordbris AS,2023-03-26,,,Active
+2157,Noah Utkast,Fjordbris AS,2026-10-04,,,Active
 2158,Lukas Eksempel,Solsiden Drift AS,2024-09-23,,59000,Active
 2159,Ella Mønster,Lyngheia Kantine AS,2020-05-26,,53500,Active
 2160,Emil Modell,Tindebrus AS,2018-12-05,,54500,Active
 2161,Maja Fiktiv,Nordlys Verksted AS,2016-07-26,,54500,Active
 2162,Ingrid Øvelse,Fjordbris AS,2018-03-24,2026-11-20,44000,Ended
-2163,Henrik Testmann,Solsiden Drift AS,2025-01-22,,,Active
+2163,Henrik Testmann,Solsiden Drift AS,2026-11-27,,,Active
 2164,Sara Demodal,Lyngheia Kantine AS,2023-06-20,,40000,Active
 2165,Jonas Demodal,Fjordbris AS,2020-02-12,,37500,Active
 2166,Lukas Utkast,Fjordbris AS,2023-08-16,,59500,Active
@@ -187,11 +187,11 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2186,Ella Demodal,Fjordbris AS,2019-09-04,,45500,Active
 2187,Sara Skisse,Nordlys Verksted AS,2018-08-30,2026-11-30,52000,Ended
 2188,Aksel Påfunn,Tindebrus AS,2023-05-04,,47500,Active
-2189,Ingrid Påfunn,Fjordbris AS,2018-06-27,,,Active
+2189,Ingrid Påfunn,Fjordbris AS,2026-11-01,,,Active
 2190,Thea Fiktiv,Lyngheia Kantine AS,2022-12-08,2026-10-21,56500,Ended
 2191,Henrik Øvelse,Nordlys Verksted AS,2022-03-03,,57500,Active
 2192,Henrik Mønster,Solsiden Drift AS,2024-09-10,,49500,Active
-2193,Filip Øvelse,Tindebrus AS,2026-04-13,,,Active
+2193,Filip Øvelse,Tindebrus AS,2026-10-28,,,Active
 2194,Thea Skisse,Tindebrus AS,2024-08-24,,51500,Active
 2195,Thea Prøve,Fjordbris AS,2024-01-10,,49000,Active
 2196,Ingrid Mønster,Fjordbris AS,2019-10-14,,54500,Active
@@ -221,7 +221,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2220,Thea Utkast,Fjordbris AS,2018-09-30,,47000,Active
 2221,Amalie Eksempel,Fjordbris AS,2025-02-19,,46500,Active
 2222,Thea Skisse,Nordlys Verksted AS,2025-12-20,,47500,Active
-2223,Filip Prøve,Tindebrus AS,2026-01-10,,,Active
+2223,Filip Prøve,Tindebrus AS,2026-11-27,,,Active
 2224,Sara Øvelse,Nordlys Verksted AS,2021-04-02,,51500,Active
 2225,Leah Påfunn,Tindebrus AS,2023-11-15,,40500,Active
 2226,Jonas Øvelse,Tindebrus AS,2025-10-28,,61500,Active
@@ -246,13 +246,13 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2245,Jonas Prøve,Nordlys Verksted AS,2020-01-16,,57500,Active
 2246,Filip Kladd,Fjordbris AS,2021-10-25,,51500,Active
 2247,Thea Fiktiv,Nordlys Verksted AS,2017-01-01,,61000,Active
-2248,Noah Skisse,Nordlys Verksted AS,2020-07-27,,,Active
+2248,Noah Skisse,Nordlys Verksted AS,2026-10-18,,,Active
 2249,Lukas Kladd,Fjordbris AS,2025-05-26,,47000,Active
 2250,Maja Påfunn,Solsiden Drift AS,2024-05-21,,37000,Active
 2251,Noah Demodal,Tindebrus AS,2017-10-29,,60500,Active
 2252,Thea Øvelse,Nordlys Verksted AS,2020-08-18,,52000,Active
 2253,Ingrid Påfunn,Tindebrus AS,2018-03-14,,60500,Active
-2254,Maja Eksempel,Lyngheia Kantine AS,2023-04-25,,,Active
+2254,Maja Eksempel,Lyngheia Kantine AS,2026-10-12,,,Active
 2255,Jonas Prøve,Tindebrus AS,2019-03-05,,50000,Active
 2256,Amalie Prøve,Fjordbris AS,2024-04-03,,42500,Active
 2257,Henrik Kladd,Lyngheia Kantine AS,2023-12-16,,40500,Active
@@ -318,9 +318,9 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2317,Maja Testmann,Nordlys Verksted AS,2021-11-20,,57500,Active
 2318,Sara Prøve,Fjordbris AS,2020-06-27,,50000,Active
 2319,Oskar Fiktiv,Lyngheia Kantine AS,2026-01-22,,40000,Active
-2320,Amalie Utkast,Lyngheia Kantine AS,2019-12-12,,,Active
+2320,Amalie Utkast,Lyngheia Kantine AS,2026-10-11,,,Active
 2321,Noah Mønster,Lyngheia Kantine AS,2019-07-27,,38000,Active
-2322,Jonas Demodal,Nordlys Verksted AS,2024-08-12,,,Active
+2322,Jonas Demodal,Nordlys Verksted AS,2026-10-09,,,Active
 2323,Ella Utkast,Solsiden Drift AS,2016-05-05,,43000,Active
 2324,Ella Kladd,Lyngheia Kantine AS,2024-06-29,,36500,Active
 2325,Jonas Mønster,Solsiden Drift AS,2020-05-11,,42000,Active
@@ -339,14 +339,14 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2338,Oskar Testmann,Lyngheia Kantine AS,2024-09-12,,48500,Active
 2339,Henrik Påfunn,Lyngheia Kantine AS,2016-11-17,,44500,Active
 2340,Thea Fiktiv,Tindebrus AS,2022-06-03,,46500,Active
-2341,Aksel Mønster,Tindebrus AS,2022-02-15,,,Active
+2341,Aksel Mønster,Tindebrus AS,2026-11-12,,,Active
 2342,Sara Testmann,Fjordbris AS,2025-02-25,,49500,Active
 2343,Amalie Øvelse,Solsiden Drift AS,2021-01-06,,47500,Active
 2344,Filip Modell,Solsiden Drift AS,2025-08-27,,60000,Active
 2345,Amalie Testmann,Lyngheia Kantine AS,2017-10-26,,58000,Active
 2346,Filip Fiktiv,Nordlys Verksted AS,2018-03-08,,41000,Active
 2347,Aksel Mønster,Tindebrus AS,2018-08-27,,43500,Active
-2348,Jakob Testmann,Lyngheia Kantine AS,2021-07-08,,,Active
+2348,Jakob Testmann,Lyngheia Kantine AS,2026-11-07,,,Active
 2349,Ingrid Mønster,Solsiden Drift AS,2017-11-04,,48500,Active
 2350,Nora Kladd,Tindebrus AS,2019-12-29,2026-11-13,38000,Ended
 2351,Noah Testmann,Lyngheia Kantine AS,2016-11-26,,60000,Active
@@ -386,7 +386,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2385,Sara Testmann,Lyngheia Kantine AS,2023-12-12,,58000,Active
 2386,Oskar Mønster,Lyngheia Kantine AS,2024-08-25,,52500,Active
 2387,Henrik Fiktiv,Fjordbris AS,2018-02-10,,56000,Active
-2388,Henrik Kladd,Nordlys Verksted AS,2017-08-14,,,Active
+2388,Henrik Kladd,Nordlys Verksted AS,2026-10-13,,,Active
 2389,Filip Skisse,Fjordbris AS,2021-08-30,,41500,Active
 2390,Jakob Modell,Fjordbris AS,2018-06-18,,58000,Active
 2391,Oskar Øvelse,Lyngheia Kantine AS,2020-11-23,,38500,Active
@@ -425,7 +425,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2424,Oskar Fiktiv,Fjordbris AS,2018-12-22,,44500,Active
 2425,Thea Skisse,Nordlys Verksted AS,2021-06-30,,36500,Active
 2426,Nora Fiktiv,Nordlys Verksted AS,2022-02-13,2026-10-31,48000,Ended
-2427,Amalie Fiktiv,Lyngheia Kantine AS,2018-02-03,,,Active
+2427,Amalie Fiktiv,Lyngheia Kantine AS,2026-11-03,,,Active
 2428,Emil Skisse,Solsiden Drift AS,2024-01-09,,38000,Active
 2429,Henrik Utkast,Solsiden Drift AS,2020-07-05,,54500,Active
 2430,Nora Skisse,Nordlys Verksted AS,2022-07-26,,56500,Active
@@ -436,7 +436,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2435,Amalie Modell,Solsiden Drift AS,2016-09-30,,36000,Active
 2436,Amalie Demodal,Nordlys Verksted AS,2019-01-18,,44000,Active
 2437,Lukas Modell,Nordlys Verksted AS,2022-04-02,,61000,Active
-2438,Jonas Utkast,Fjordbris AS,2017-09-14,,,Active
+2438,Jonas Utkast,Fjordbris AS,2026-10-06,,,Active
 2439,Filip Mønster,Solsiden Drift AS,2018-02-01,,57000,Active
 2440,Sara Modell,Tindebrus AS,2016-09-04,,45500,Active
 2441,Leah Utkast,Tindebrus AS,2026-02-12,,52000,Active
@@ -444,12 +444,12 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2443,Nora Utkast,Fjordbris AS,2019-07-21,,42000,Active
 2444,Henrik Eksempel,Tindebrus AS,2025-04-01,,49500,Active
 2445,Noah Kladd,Solsiden Drift AS,2017-11-14,,61000,Active
-2446,Jakob Påfunn,Tindebrus AS,2020-06-15,,,Active
+2446,Jakob Påfunn,Tindebrus AS,2026-10-15,,,Active
 2447,Filip Skisse,Fjordbris AS,2016-04-11,,44500,Active
 2448,Ella Kladd,Solsiden Drift AS,2024-03-27,,41500,Active
 2449,Maja Testmann,Nordlys Verksted AS,2019-09-18,,60000,Active
 2450,Henrik Modell,Lyngheia Kantine AS,2023-06-27,,39000,Active
-2451,Noah Testmann,Nordlys Verksted AS,2022-02-16,,,Active
+2451,Noah Testmann,Nordlys Verksted AS,2026-09-23,,,Active
 2452,Jonas Fiktiv,Tindebrus AS,2016-11-05,,37500,Active
 2453,Thea Mønster,Fjordbris AS,2024-02-03,,43500,Active
 2454,Noah Fiktiv,Nordlys Verksted AS,2024-12-23,2026-10-21,43000,Ended
@@ -470,17 +470,17 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2469,Nora Skisse,Fjordbris AS,2025-02-08,,58500,Active
 2470,Leah Fiktiv,Fjordbris AS,2025-10-12,,59000,Active
 2471,Ella Eksempel,Fjordbris AS,2022-03-03,,53500,Active
-2472,Jakob Øvelse,Fjordbris AS,2023-03-12,,,Active
+2472,Jakob Øvelse,Fjordbris AS,2026-11-18,,,Active
 2473,Thea Eksempel,Solsiden Drift AS,2020-02-09,,54500,Active
 2474,Lukas Påfunn,Solsiden Drift AS,2018-04-10,,46500,Active
 2475,Lukas Utkast,Nordlys Verksted AS,2024-04-21,,42000,Active
 2476,Ingrid Mønster,Nordlys Verksted AS,2021-03-24,,36000,Active
 2477,Sofie Demodal,Tindebrus AS,2021-08-16,,61000,Active
-2478,Amalie Øvelse,Solsiden Drift AS,2017-09-03,,,Active
+2478,Amalie Øvelse,Solsiden Drift AS,2026-10-28,,,Active
 2479,Ingrid Skisse,Solsiden Drift AS,2018-03-27,,38500,Active
 2480,Amalie Testmann,Tindebrus AS,2023-10-07,,44500,Active
 2481,Amalie Mønster,Lyngheia Kantine AS,2019-07-05,,37000,Active
-2482,Nora Kladd,Fjordbris AS,2018-10-21,,,Active
+2482,Nora Kladd,Fjordbris AS,2026-11-08,,,Active
 2483,Ingrid Fiktiv,Tindebrus AS,2016-08-26,,56000,Active
 2484,Noah Modell,Tindebrus AS,2024-03-24,,58000,Active
 2485,Jonas Demodal,Solsiden Drift AS,2016-03-10,,41000,Active
@@ -518,7 +518,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2517,Jonas Prøve,Tindebrus AS,2018-06-29,,43500,Active
 2518,Ella Øvelse,Nordlys Verksted AS,2021-03-16,,57000,Active
 2519,Emil Fiktiv,Tindebrus AS,2017-01-26,,39500,Active
-2520,Jonas Utkast,Tindebrus AS,2025-11-12,,,Active
+2520,Jonas Utkast,Tindebrus AS,2026-11-20,,,Active
 2521,Maja Testmann,Nordlys Verksted AS,2020-12-12,,48500,Active
 2522,Jonas Kladd,Nordlys Verksted AS,2021-07-20,,53500,Active
 2523,Leah Mønster,Fjordbris AS,2022-12-16,,43000,Active
@@ -543,7 +543,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2542,Emil Utkast,Nordlys Verksted AS,2019-09-22,,58500,Active
 2543,Sara Skisse,Solsiden Drift AS,2026-04-17,,61500,Active
 2544,Maja Modell,Nordlys Verksted AS,2022-03-25,,36000,Active
-2545,Nora Prøve,Nordlys Verksted AS,2020-06-30,,,Active
+2545,Nora Prøve,Nordlys Verksted AS,2026-11-05,,,Active
 2546,Filip Modell,Nordlys Verksted AS,2019-11-22,,49500,Active
 2547,Sofie Påfunn,Tindebrus AS,2025-12-21,,61500,Active
 2548,Maja Kladd,Lyngheia Kantine AS,2017-04-02,,55500,Active
@@ -568,10 +568,10 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2567,Sofie Demodal,Fjordbris AS,2025-07-24,,50000,Active
 2568,Maja Kladd,Solsiden Drift AS,2020-03-15,,58500,Active
 2569,Nora Prøve,Lyngheia Kantine AS,2017-11-03,,51500,Active
-2570,Leah Kladd,Nordlys Verksted AS,2021-07-17,,,Active
+2570,Leah Kladd,Nordlys Verksted AS,2026-10-01,,,Active
 2571,Jonas Øvelse,Solsiden Drift AS,2018-08-28,,59500,Active
 2572,Nora Mønster,Fjordbris AS,2021-11-20,,36000,Active
-2573,Aksel Påfunn,Solsiden Drift AS,2020-03-09,,,Active
+2573,Aksel Påfunn,Solsiden Drift AS,2026-10-08,,,Active
 2574,Aksel Mønster,Tindebrus AS,2022-08-27,,51000,Active
 2575,Lukas Utkast,Nordlys Verksted AS,2023-11-17,,47000,Active
 2576,Oskar Demodal,Nordlys Verksted AS,2018-06-18,,37000,Active
@@ -615,7 +615,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2614,Sara Utkast,Solsiden Drift AS,2024-01-04,,55000,Active
 2615,Emil Skisse,Tindebrus AS,2018-01-08,,57000,Active
 2616,Amalie Testmann,Tindebrus AS,2018-04-13,,42000,Active
-2617,Ingrid Påfunn,Fjordbris AS,2020-12-29,,,Active
+2617,Ingrid Påfunn,Fjordbris AS,2026-10-24,,,Active
 2618,Aksel Testmann,Solsiden Drift AS,2021-10-19,,57000,Active
 2619,Lukas Modell,Solsiden Drift AS,2024-09-08,,37000,Active
 2620,Leah Øvelse,Lyngheia Kantine AS,2021-09-19,,48000,Active
@@ -624,7 +624,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2623,Ella Fiktiv,Nordlys Verksted AS,2024-11-25,2026-11-30,48000,Ended
 2624,Ella Kladd,Nordlys Verksted AS,2020-04-02,,50500,Active
 2625,Sara Kladd,Lyngheia Kantine AS,2024-04-18,,37000,Active
-2626,Filip Modell,Lyngheia Kantine AS,2023-07-23,,,Active
+2626,Filip Modell,Lyngheia Kantine AS,2026-09-30,,,Active
 2627,Henrik Testmann,Fjordbris AS,2024-01-03,,50000,Active
 2628,Ella Prøve,Nordlys Verksted AS,2017-02-06,,47000,Active
 2629,Nora Påfunn,Tindebrus AS,2025-12-16,,54500,Active
@@ -632,7 +632,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2631,Leah Eksempel,Solsiden Drift AS,2018-01-08,,55000,Active
 2632,Ingrid Fiktiv,Lyngheia Kantine AS,2023-06-18,,42500,Active
 2633,Nora Modell,Fjordbris AS,2017-05-12,,39500,Active
-2634,Jakob Modell,Tindebrus AS,2024-04-07,,,Active
+2634,Jakob Modell,Tindebrus AS,2026-10-07,,,Active
 2635,Ingrid Fiktiv,Solsiden Drift AS,2016-04-16,,41000,Active
 2636,Lukas Kladd,Fjordbris AS,2016-10-21,,46000,Active
 2637,Amalie Kladd,Lyngheia Kantine AS,2024-02-09,2026-11-30,58000,Ended
@@ -647,7 +647,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2646,Emil Modell,Tindebrus AS,2018-03-01,,38500,Active
 2647,Emil Fiktiv,Solsiden Drift AS,2021-04-11,,49500,Active
 2648,Ingrid Påfunn,Fjordbris AS,2020-12-12,,48500,Active
-2649,Emil Utkast,Tindebrus AS,2017-01-25,,,Active
+2649,Emil Utkast,Tindebrus AS,2026-11-21,,,Active
 2650,Henrik Skisse,Lyngheia Kantine AS,2023-03-10,,56500,Active
 2651,Aksel Eksempel,Fjordbris AS,2023-05-08,,38500,Active
 2652,Emil Testmann,Solsiden Drift AS,2023-10-17,,55500,Active
@@ -656,7 +656,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2655,Sofie Kladd,Lyngheia Kantine AS,2025-10-28,,44000,Active
 2656,Jonas Kladd,Nordlys Verksted AS,2019-09-01,,49500,Active
 2657,Leah Utkast,Nordlys Verksted AS,2022-08-28,,52000,Active
-2658,Emil Øvelse,Lyngheia Kantine AS,2016-03-04,,,Active
+2658,Emil Øvelse,Lyngheia Kantine AS,2026-11-12,,,Active
 2659,Sofie Fiktiv,Nordlys Verksted AS,2020-03-25,,55500,Active
 2660,Filip Testmann,Tindebrus AS,2020-10-24,,46500,Active
 2661,Lukas Øvelse,Solsiden Drift AS,2022-04-07,,51000,Active
@@ -682,10 +682,10 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2681,Leah Utkast,Solsiden Drift AS,2023-12-29,,51000,Active
 2682,Jakob Testmann,Tindebrus AS,2022-03-02,,39500,Active
 2683,Lukas Modell,Nordlys Verksted AS,2018-08-27,,52500,Active
-2684,Ingrid Øvelse,Lyngheia Kantine AS,2020-05-18,,,Active
+2684,Ingrid Øvelse,Lyngheia Kantine AS,2026-10-02,,,Active
 2685,Filip Mønster,Fjordbris AS,2020-05-05,,51500,Active
 2686,Jonas Skisse,Lyngheia Kantine AS,2023-08-23,,49500,Active
-2687,Thea Kladd,Lyngheia Kantine AS,2017-04-20,,,Active
+2687,Thea Kladd,Lyngheia Kantine AS,2026-10-14,,,Active
 2688,Jonas Utkast,Fjordbris AS,2022-11-21,,42000,Active
 2689,Jonas Modell,Tindebrus AS,2021-04-21,,52000,Active
 2690,Aksel Skisse,Nordlys Verksted AS,2016-06-25,,53000,Active
@@ -708,14 +708,14 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2707,Sofie Eksempel,Fjordbris AS,2026-04-24,,51500,Active
 2708,Lukas Utkast,Lyngheia Kantine AS,2020-08-09,,54000,Active
 2709,Filip Prøve,Nordlys Verksted AS,2023-09-21,,58500,Active
-2710,Nora Testmann,Tindebrus AS,2016-01-08,,,Active
+2710,Nora Testmann,Tindebrus AS,2026-11-20,,,Active
 2711,Thea Påfunn,Tindebrus AS,2024-02-13,,60500,Active
 2712,Nora Demodal,Fjordbris AS,2022-05-23,,61000,Active
 2713,Sara Fiktiv,Nordlys Verksted AS,2020-08-28,,39500,Active
 2714,Jonas Kladd,Lyngheia Kantine AS,2018-05-09,,40500,Active
 2715,Jonas Påfunn,Lyngheia Kantine AS,2021-10-21,,46500,Active
 2716,Noah Øvelse,Fjordbris AS,2017-01-24,,37500,Active
-2717,Thea Fiktiv,Tindebrus AS,2021-07-14,,,Active
+2717,Thea Fiktiv,Tindebrus AS,2026-10-29,,,Active
 2718,Sofie Demodal,Lyngheia Kantine AS,2019-10-26,,40000,Active
 2719,Thea Påfunn,Solsiden Drift AS,2026-04-08,,49000,Active
 2720,Sara Demodal,Tindebrus AS,2017-01-16,,48500,Active
@@ -749,7 +749,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2748,Henrik Testmann,Fjordbris AS,2019-10-06,,50500,Active
 2749,Oskar Fiktiv,Lyngheia Kantine AS,2022-06-13,,40500,Active
 2750,Nora Skisse,Tindebrus AS,2018-01-08,,49000,Active
-2751,Amalie Modell,Nordlys Verksted AS,2016-05-18,,,Active
+2751,Amalie Modell,Nordlys Verksted AS,2026-09-30,,,Active
 2752,Ella Påfunn,Solsiden Drift AS,2018-02-22,,57000,Active
 2753,Amalie Fiktiv,Tindebrus AS,2025-05-30,,52500,Active
 2754,Sofie Eksempel,Lyngheia Kantine AS,2020-12-10,,57000,Active
@@ -800,7 +800,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2799,Lukas Mønster,Fjordbris AS,2021-01-14,,47000,Active
 2800,Filip Demodal,Lyngheia Kantine AS,2022-05-31,,41500,Active
 2801,Nora Fiktiv,Lyngheia Kantine AS,2024-03-04,,36500,Active
-2802,Lukas Prøve,Fjordbris AS,2017-05-15,,,Active
+2802,Lukas Prøve,Fjordbris AS,2026-10-19,,,Active
 2803,Lukas Påfunn,Tindebrus AS,2023-04-16,,60500,Active
 2804,Ingrid Demodal,Fjordbris AS,2019-12-05,,46500,Active
 2805,Emil Prøve,Solsiden Drift AS,2016-04-02,,57500,Active
@@ -813,7 +813,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2812,Thea Påfunn,Solsiden Drift AS,2016-01-26,,58500,Active
 2813,Noah Kladd,Lyngheia Kantine AS,2025-10-10,,42000,Active
 2814,Henrik Øvelse,Tindebrus AS,2022-01-04,,45500,Active
-2815,Sara Eksempel,Fjordbris AS,2022-05-22,,,Active
+2815,Sara Eksempel,Fjordbris AS,2026-09-21,,,Active
 2816,Nora Demodal,Tindebrus AS,2025-10-07,,50000,Active
 2817,Lukas Fiktiv,Tindebrus AS,2016-07-29,,50000,Active
 2818,Leah Fiktiv,Tindebrus AS,2019-08-13,,46500,Active
@@ -835,7 +835,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2834,Emil Eksempel,Tindebrus AS,2020-08-13,,59000,Active
 2835,Filip Mønster,Solsiden Drift AS,2020-08-04,,37500,Active
 2836,Leah Påfunn,Nordlys Verksted AS,2026-01-17,,44500,Active
-2837,Filip Eksempel,Solsiden Drift AS,2023-05-23,,,Active
+2837,Filip Eksempel,Solsiden Drift AS,2026-11-13,,,Active
 2838,Henrik Øvelse,Tindebrus AS,2025-01-22,,45500,Active
 2839,Lukas Skisse,Lyngheia Kantine AS,2016-06-23,,40500,Active
 2840,Sofie Påfunn,Tindebrus AS,2020-11-23,2026-10-16,61500,Ended
@@ -880,8 +880,8 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2879,Filip Kladd,Tindebrus AS,2016-03-21,,51500,Active
 2880,Sofie Demodal,Nordlys Verksted AS,2018-02-04,,38000,Active
 2881,Oskar Kladd,Tindebrus AS,2019-07-18,,53000,Active
-2882,Nora Øvelse,Nordlys Verksted AS,2022-01-10,,,Active
-2883,Filip Utkast,Tindebrus AS,2025-06-28,,,Active
+2882,Nora Øvelse,Nordlys Verksted AS,2026-11-18,,,Active
+2883,Filip Utkast,Tindebrus AS,2026-11-27,,,Active
 2884,Lukas Mønster,Lyngheia Kantine AS,2016-05-28,,60000,Active
 2885,Nora Skisse,Lyngheia Kantine AS,2022-02-25,,59500,Active
 2886,Ella Demodal,Fjordbris AS,2026-01-08,,60000,Active
@@ -907,7 +907,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2906,Aksel Øvelse,Fjordbris AS,2016-11-13,,60500,Active
 2907,Filip Utkast,Fjordbris AS,2020-12-22,,57500,Active
 2908,Filip Påfunn,Tindebrus AS,2017-10-09,,45000,Active
-2909,Jonas Utkast,Nordlys Verksted AS,2020-07-25,,,Active
+2909,Jonas Utkast,Nordlys Verksted AS,2026-11-01,,,Active
 2910,Jonas Eksempel,Fjordbris AS,2019-04-15,,44000,Active
 2911,Maja Prøve,Fjordbris AS,2018-12-09,,42500,Active
 2912,Henrik Eksempel,Lyngheia Kantine AS,2023-06-11,,58000,Active
@@ -919,7 +919,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2918,Thea Demodal,Fjordbris AS,2021-10-11,,49000,Active
 2919,Aksel Øvelse,Fjordbris AS,2020-10-27,,39000,Active
 2920,Ingrid Utkast,Fjordbris AS,2020-07-20,,40500,Active
-2921,Amalie Øvelse,Tindebrus AS,2022-10-25,,,Active
+2921,Amalie Øvelse,Tindebrus AS,2026-10-20,,,Active
 2922,Emil Øvelse,Solsiden Drift AS,2019-09-04,,48500,Active
 2923,Leah Modell,Lyngheia Kantine AS,2024-06-06,2026-11-30,45000,Ended
 2924,Sofie Skisse,Tindebrus AS,2025-04-07,,40500,Active
@@ -937,7 +937,7 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2936,Lukas Mønster,Tindebrus AS,2023-08-12,,47500,Active
 2937,Jakob Prøve,Tindebrus AS,2020-06-04,,37500,Active
 2938,Aksel Øvelse,Solsiden Drift AS,2019-04-26,,49000,Active
-2939,Henrik Skisse,Solsiden Drift AS,2019-07-06,,,Active
+2939,Henrik Skisse,Solsiden Drift AS,2026-10-02,,,Active
 2940,Amalie Utkast,Fjordbris AS,2024-12-11,2026-10-31,46000,Ended
 2941,Emil Mønster,Solsiden Drift AS,2016-06-03,,61500,Active
 2942,Sofie Mønster,Nordlys Verksted AS,2023-02-11,,40000,Active
@@ -977,14 +977,14 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2976,Maja Testmann,Solsiden Drift AS,2023-07-29,,54000,Active
 2977,Lukas Eksempel,Lyngheia Kantine AS,2024-05-05,,49500,Active
 2978,Jonas Testmann,Fjordbris AS,2019-02-13,,56000,Active
-2979,Henrik Skisse,Fjordbris AS,2017-06-25,,,Active
+2979,Henrik Skisse,Fjordbris AS,2026-10-22,,,Active
 2980,Ella Testmann,Tindebrus AS,2018-02-04,,38500,Active
 2981,Jakob Eksempel,Lyngheia Kantine AS,2022-11-26,,51000,Active
 2982,Lukas Demodal,Tindebrus AS,2025-03-31,,58500,Active
 2983,Jakob Øvelse,Lyngheia Kantine AS,2022-06-26,,50500,Active
 2984,Henrik Eksempel,Tindebrus AS,2020-09-30,,48500,Active
 2985,Sofie Testmann,Tindebrus AS,2024-02-22,,49000,Active
-2986,Sara Fiktiv,Solsiden Drift AS,2021-10-26,,,Active
+2986,Sara Fiktiv,Solsiden Drift AS,2026-10-15,,,Active
 2987,Jonas Demodal,Nordlys Verksted AS,2021-12-27,,57500,Active
 2988,Thea Demodal,Lyngheia Kantine AS,2021-11-22,,42000,Active
 2989,Jonas Skisse,Solsiden Drift AS,2023-11-18,,61500,Active
@@ -997,5 +997,5 @@ employee_no,name,company,start_date,end_date,monthly_salary,contract_status
 2996,Ingrid Utkast,Solsiden Drift AS,2021-04-12,,38000,Active
 2997,Sara Utkast,Lyngheia Kantine AS,2022-12-17,,46000,Active
 2998,Sofie Testmann,Tindebrus AS,2016-03-06,,45000,Active
-2999,Lukas Fiktiv,Solsiden Drift AS,2024-02-25,,,Active
+2999,Lukas Fiktiv,Solsiden Drift AS,2026-09-17,,,Active
 3000,Amalie Testmann,Tindebrus AS,2025-12-03,,44500,Active

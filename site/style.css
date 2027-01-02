@@ -18,10 +18,10 @@ main:has(#verdict[hidden]){grid-template-areas:"fool fool" "list controls" "list
 button{font:inherit;cursor:pointer}
 #tricks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 #tricks button,label span{display:flex;align-items:center;text-align:left;min-height:44px;width:100%;padding:6px 12px;border:1px solid #a9b2b8;border-radius:8px;background:#fff;color:var(--ink);font-size:15px;line-height:1.25}
-#tricks button:hover,label:hover span{border-color:var(--ink)}
+#tricks button:disabled{color:var(--soft);cursor:default}#tricks button:hover:enabled,label:hover span{border-color:var(--ink)}
 #tricks button[aria-pressed=true],label input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
 #hint{margin:8px 0 16px;color:var(--soft);font-size:15px}
-fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:.7fr 1.15fr 1fr;gap:8px}
+fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 legend{margin-bottom:8px}
 label{cursor:pointer}label input{position:absolute;opacity:0}
 #run{width:100%;min-height:52px;margin-top:16px;border:0;border-radius:8px;background:var(--yellow);color:var(--ink);font-weight:700;font-size:17px}
@@ -42,7 +42,7 @@ label{cursor:pointer}label input{position:absolute;opacity:0}
 #browser{background:#fff;border:1px solid #b9c3ca;border-radius:10px;overflow:hidden}
 #bar{display:flex;align-items:center;gap:6px;background:#dfe5e9;padding:8px 14px;font-size:14px;color:#3a4852}
 #bar i{width:10px;height:10px;border-radius:50%;background:#aab6bf}#bar span{margin-left:8px}
-#hr{padding:14px 18px;height:300px;font-size:15px;overflow:hidden}
+#hr{padding:14px 18px;min-height:300px;font-size:15px}
 #hr h3{margin:0 0 8px;color:var(--blue);font-size:19px}
 #hr dl{display:grid;grid-template-columns:132px minmax(0,1fr);gap:5px 8px;margin:0;align-items:center}
 #hr dt{font-weight:600}#hr dd{margin:0;min-height:26px;padding:1px 6px;border-radius:4px;border:1.5px solid transparent;overflow-wrap:anywhere}

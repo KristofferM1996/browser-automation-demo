@@ -30,7 +30,8 @@ def main():
         leaver = {"employee_no": number, "name": name, "end_date": end}
         chance = pick.random()
         if chance < 0.06:
-            row["monthly_salary"] = ""  # never started
+            # Never started: no salary, and a start date close to the end date
+            row |= {"monthly_salary": "", "start_date": end - timedelta(days=number % 60)}
         elif chance < 0.08:
             row |= {"end_date": end, "contract_status": "Ended"}  # done before
         elif chance < 0.095:
