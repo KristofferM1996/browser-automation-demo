@@ -146,7 +146,7 @@ python -m mypy
 python -m pytest
 ```
 
-There are 104 tests. Most check the rules without a browser. Thirteen run the whole flow in a real browser against the demo website, and thirteen use the web page like a visitor. GitHub Actions runs them in Chrome, and the whole flow also in Edge.
+There are 104 tests. Most check the rules without a browser. Thirteen run the whole flow in a real browser against the demo website, and thirteen use the web page like a visitor. GitHub Actions runs them in Chrome, and the whole flow also in Edge on Windows.
 
 ## Limits
 
