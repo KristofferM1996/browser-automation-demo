@@ -55,9 +55,9 @@ SALARY = """<p id="salary">Monthly salary: {monthly_salary}</p>
 <script>document.getElementById('save').onclick = () => document.getElementById('confirm').hidden = false;</script>"""
 
 
-def read_employees():
+def read_employees(paths=(DATA, THOUSAND)):
     employees = {}
-    for path in (DATA, THOUSAND):
+    for path in paths:
         with path.open(encoding="utf-8", newline="") as file:
             employees |= {row["employee_no"]: row for row in csv.DictReader(file)}
     return employees
@@ -75,6 +75,11 @@ class DemoSite(ThreadingHTTPServer):
         # For these employees the first save goes through, but the site answers with an error.
         self.lose_reply_for = set(lose_reply_for)
         self.saves = []
+        self.lock = threading.Lock()  # every request has its own thread
+
+    def __exit__(self, *args):
+        self.shutdown()
+        super().__exit__(*args)
 
     @property
     def url(self):
@@ -110,16 +115,19 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         length = int(self.headers.get("Content-Length", 0))
-        form = parse_qs(self.rfile.read(length).decode("utf-8"))
-        employee = self.employee("/form")
+        form = parse_qs(self.rfile.read(length).decode("utf-8"), keep_blank_values=True)
         field = next((name for name in FIELDS if name in form), None)
+        with self.server.lock:
+            employee = self.employee("/form")
+            if employee and field:
+                number = employee["employee_no"]
+                employee[field] = form[field][0].strip()
+                self.server.saves.append((number, field, employee[field]))
+                lose_reply = number in self.server.lose_reply_for
+                self.server.lose_reply_for.discard(number)
         if not employee or not field:
             return self.reply(404, "Not found")
-        number = employee["employee_no"]
-        employee[field] = form[field][0].strip()
-        self.server.saves.append((number, field, employee[field]))
-        if number in self.server.lose_reply_for:
-            self.server.lose_reply_for.discard(number)
+        if lose_reply:
             return self.reply(500, "Internal error")
         self.show_form(f'<p class="saved" id="saved-{field}">{FIELDS[field]} saved</p>')
 
@@ -128,7 +136,8 @@ class Handler(BaseHTTPRequestHandler):
         return self.server.employees.get(number) if prefix == page else None
 
     def show_form(self, message=""):
-        values = {key: escape(value) for key, value in self.employee("/form").items()}
+        with self.server.lock:
+            values = {key: escape(value) for key, value in self.employee("/form").items()}
         salary = (SALARY if values["monthly_salary"] else NO_SALARY).format(**values)
         self.reply(200, PAGE.format(title="Employee form", body=FORM.format(message=message, salary=salary, **values)))
 

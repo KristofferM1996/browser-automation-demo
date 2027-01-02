@@ -4,24 +4,30 @@ const COLOURS = ['#2f9e62', '#8b9aa5', '#eda100', '#c0392b', '#c0392b'], EMPTY =
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const number = n => n.toLocaleString('en-GB');
 const clock = s => { s = Math.floor(s); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60; return `${h ? `${h}:${String(m).padStart(2, '0')}` : m}:${String(s % 60).padStart(2, '0')}`; };
-const words = s => { const m = Math.round(s / 60), h = Math.floor(m / 60); return h ? `${h} ${h === 1 ? 'hour' : 'hours'}${m % 60 ? ` ${m % 60} min` : ''}` : `${Math.floor(s / 60)} min ${Math.round(s % 60)} s`; };
+const words = exact => { const s = Math.round(exact), m = Math.round(s / 60), h = Math.floor(m / 60); return h ? `${h} ${h === 1 ? 'hour' : 'hours'}${m % 60 ? ` ${m % 60} min` : ''}` : `${Math.floor(s / 60)} min ${s % 60} s`; };
 const runs = {}; let frame = 0, at = 0;
 
 function grid(canvas, colour) {
   const across = canvas.clientWidth > 420 ? 50 : 40, down = PEOPLE / across, ratio = devicePixelRatio || 1;
-  canvas.style.aspectRatio = `${across}/${down}`;
-  const width = canvas.width = Math.round(canvas.clientWidth * ratio), size = width / across; canvas.height = Math.round(size * down);
+  const width = Math.round(canvas.clientWidth * ratio), size = width / across, height = Math.round(size * down);
+  // A new size makes a new picture in memory, so only set it when it has changed.
+  if (canvas.width !== width || canvas.height !== height) { canvas.style.aspectRatio = `${across}/${down}`; canvas.width = width; canvas.height = height; }
   const pen = canvas.getContext('2d'), gap = Math.max(1, size * .16);
+  pen.clearRect(0, 0, width, height);
   for (let n = 0; n < PEOPLE; n++) { pen.fillStyle = colour(n) ?? EMPTY; pen.fillRect((n % across) * size + gap / 2, Math.floor(n / across) * size + gap / 2, size - gap, size - gap); }
 }
 const pace = () => Number($('pace').value);
 const run = () => runs[document.querySelector('[name=browsers]:checked').value];
 
+// The clock shows whole seconds, so the count by hand must use the same ones.
+const shown = seconds => seconds >= run().seconds ? Math.round(run().seconds) : Math.floor(seconds);
+const byHand = seconds => Math.min(PEOPLE, Math.floor(shown(seconds) / pace()));
+
 function draw(seconds) {
-  at = seconds; const r = run(), finished = r.order.filter(t => t <= seconds + .05).length, hand = Math.min(PEOPLE, Math.floor(seconds / pace()));
+  at = seconds; const r = run(), finished = r.order.filter(t => t <= seconds + .05).length, hand = byHand(seconds);
   grid($('bot'), n => r.done[n][0] / 10 <= seconds + .05 ? COLOURS[r.done[n][1]] : null);
   grid($('hand'), n => n < hand ? COLOURS[0] : null);
-  $('clock').textContent = clock(seconds >= r.seconds ? Math.round(r.seconds) : seconds); $('bot-count').textContent = `${number(finished)} of 1,000`; $('hand-count').textContent = `${number(hand)} of 1,000`;
+  $('clock').textContent = clock(shown(seconds)); $('bot-count').textContent = `${number(finished)} of 1,000`; $('hand-count').textContent = `${number(hand)} of 1,000`;
 }
 function bars() {
   const all = [['By hand', PEOPLE * pace(), ''], ...[1, 8].map(b => [`The bot, ${b === 1 ? '1 browser' : `${b} browsers`}`, runs[b].seconds, 'bot'])], most = Math.max(...all.map(a => a[1]));
@@ -31,7 +37,7 @@ function bars() {
   }));
 }
 function end() {
-  const r = run(), hand = Math.min(PEOPLE, Math.floor(r.seconds / pace())); draw(r.seconds);
+  const r = run(), hand = byHand(r.seconds); draw(r.seconds);
   $('race-text').textContent = `When the bot was done with 1,000, a person had done ${number(hand)}. The rest would take another ${words(PEOPLE * pace() - r.seconds)}, without a break.`;
   $('again').textContent = 'Play again'; $('again').disabled = false; frame = 0;
 }

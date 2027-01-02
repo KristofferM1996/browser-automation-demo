@@ -24,9 +24,9 @@ The program sets the end date and the contract status. It checks every row befor
 
 ![The report after a run: ten registered, one already done and one that needs review](docs/report.png)
 
-*The report from the example list, shown as a table.*
+*The report from the example list. The program makes it as an Excel file and a CSV file.*
 
-`Python` · `Selenium` · `pytest` · `HTML and JavaScript` · `GitHub Actions`
+`Python` · `Selenium` · `openpyxl` · `pytest` · `HTML and JavaScript` · `GitHub Actions`
 
 ## The problem
 
@@ -36,7 +36,7 @@ Someone gets a list of leavers and updates each person in a website by hand. It 
 
 For each row in the list, the program:
 
-1. checks for missing values, invalid dates and people listed twice
+1. checks for missing values, invalid dates, dates that have not come yet and people listed twice
 2. finds the person and compares the name with the system
 3. checks whether the person has a registered salary, which decides what to save:
 
@@ -49,7 +49,7 @@ For each row in the list, the program:
 5. saves only what is missing
 6. opens the person again and checks that everything was stored
 
-Anything unclear is left for a person to look at. The program never guesses.
+Anything unclear is left for a person to look at. That includes a missing start date, and someone without a salary who started more than 90 days before the end date. The program never guesses.
 
 ## Try it
 
@@ -79,7 +79,17 @@ The example list has 12 rows. Ten are registered, one was done before, and one i
     1  needs review
 ```
 
-The report in `output/` gives the reason for each row.
+The report in `output/` gives the reason for each row, and the end date and status before and after. The list can be separated with commas or semicolons, so a CSV file from a Norwegian Excel also works.
+
+### Go on after a stop
+
+Every person is written to the report as soon as they are finished. If a run stops halfway, the same command with `--resume` skips everyone who is finished, and looks up the rest again:
+
+```
+python -m leavers data/leavers.csv --resume output/report-20261231-120000.csv
+```
+
+The demo website forgets everything when it stops. To try this, keep it running with `python -m demo_site.server`, and add `--url http://127.0.0.1:8000` to both commands.
 
 ### See what it stops
 
@@ -105,13 +115,15 @@ python -m leavers data/leavers-with-mistakes.csv
 
 **It looks more often, instead of waiting longer.** Selenium checks the page twice a second as standard. Checking 20 times a second almost halved the time, and the limit for a slow page is the same as before.
 
+**A browser that stops is replaced.** When Chrome's driver dies, the errors come from the network library and not from Selenium. An earlier version did not catch them, so the program stopped without a report. Now it closes the old browser, opens a new one and looks the person up again. A test ends the driver in the middle of a run.
+
 **Neither row is used when a person is listed twice.** The list does not say which row is right.
 
-**The run stops after three failures in a row.** By then the website is probably down or has changed. The remaining rows are marked `not tried`.
+**The run stops after three failures in a row.** By then the website is probably down or has changed. The remaining rows are marked `not tried`. With several browsers, a person who is saved a moment later does not start the run again.
 
 **One file knows the website.** Buttons, fields and the frame around the form are only named in `leavers/hr_site.py`. If the website changes, that is the file to update.
 
-**Logs and reports use employee numbers, not names.** The numbers can still identify people, so real logs would need the same care as the list.
+**Logs and reports use employee numbers, not names.** If a name is in the wrong column, it is not shown. The numbers can still identify people, so real logs would need the same care as the list.
 
 ## Where to look
 
@@ -120,6 +132,7 @@ python -m leavers data/leavers-with-mistakes.csv
 | `leavers/validate.py` | Checks on the list |
 | `leavers/process.py` | Rules for what to save, skip or stop |
 | `leavers/hr_site.py` | Selenium code for the website |
+| `leavers/report.py` | The Excel and CSV reports, and who to skip with `--resume` |
 | `demo_site/server.py` | The made-up HR website |
 | `demo_site/playground.py`, `site/` | The web page where you can change the list. Build it with `python scripts/build_demo.py --serve` |
 | `data/` | Made-up employees and leavers |
@@ -129,10 +142,11 @@ python -m leavers data/leavers-with-mistakes.csv
 ```
 python -m pip install -r requirements-dev.txt
 python -m ruff check .
+python -m mypy
 python -m pytest
 ```
 
-There are 40 tests. Most check the rules without a browser. Nine run the whole flow in a real browser against the demo website, and two of them check that the web page gives the same answers. GitHub Actions runs them all.
+There are 104 tests. Most check the rules without a browser. Thirteen run the whole flow in a real browser against the demo website, and thirteen use the web page like a visitor. GitHub Actions runs them in Chrome, and the whole flow also in Edge.
 
 ## Limits
 
