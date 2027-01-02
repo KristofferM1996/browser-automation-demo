@@ -2,15 +2,15 @@
 
 [![Tests](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/KristofferM1996/offboarding-bot/actions/workflows/tests.yml)
 
-**Registers people who have left their jobs, in an HR website without an API. 1,000 people take two and a half minutes on the demo website.**
+**Registers people who have left their jobs, in an HR website without an API. 1,000 people take just over three minutes on the demo website.**
 
 ## [Watch it register 1,000 people, then try to fool it](https://kristofferm1996.github.io/offboarding-bot/)
 
 | 1,000 people | Time |
 |---|---|
 | By hand, 30 seconds each | 8 hours 20 minutes |
-| The bot with one browser | 18 minutes 34 seconds |
-| **The bot with eight browsers** | **2 minutes 30 seconds** |
+| The bot with one browser | 18 minutes 3 seconds |
+| **The bot with eight browsers** | **3 minutes 10 seconds** |
 
 The two runs with the bot were measured in real Chrome, and every registered person was checked in the website afterwards. 30 seconds by hand is my own estimate, from doing this kind of work.
 
